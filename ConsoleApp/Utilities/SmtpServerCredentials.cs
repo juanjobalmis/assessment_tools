@@ -12,17 +12,19 @@ namespace AssessmentTools.Utilities
         private const string KEY = "secure";
         public string Host { get; set; }
         public int Port { get; set; }
-        public string User { get; set; }
+        public string Name { get; set; }
+        public string Mail { get; set; }
         public string PassWord { get; set; }
         public bool EnableSSL { get; set; }
 
-        private enum ServerOption { GMail = 1, Office365 = 2 }
+        private enum ServerOption { GMail = 1, Office365 = 2, Strato = 3 }
 
         private static string Server(ServerOption option)
         => option switch
         {
             ServerOption.GMail => "smtp.gmail.com",
             ServerOption.Office365 => "smtp.office365.com",
+            ServerOption.Strato => "smtp.strato.com",
             _ => throw new Exception("Invalid server option")
         };
 
@@ -40,7 +42,7 @@ namespace AssessmentTools.Utilities
         {
             byte[] plaintextBytes = Encoding.UTF8.GetBytes(plaintext);
             byte[] saltBytes = GenerateRandomSalt();
-            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000)) // Incrementamos el conteo de iteraciones
+            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000, HashAlgorithmName.SHA256)) // Usamos SHA256 como algoritmo de hash
             {
                 using (Aes encryptor = Aes.Create())
                 {
@@ -66,7 +68,7 @@ namespace AssessmentTools.Utilities
             byte[] saltBytes = new byte[16];
             Array.Copy(encryptedBytes, 0, saltBytes, 0, saltBytes.Length); // Extraemos la sal
 
-            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000)) // Mismo conteo de iteraciones
+            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000, HashAlgorithmName.SHA256)) // Usamos SHA256 como algoritmo de hash
             {
                 using (Aes decryptor = Aes.Create())
                 {
@@ -96,16 +98,16 @@ namespace AssessmentTools.Utilities
             {
                 if (askIfNotExist)
                 {
-                    Console.WriteLine($"A GMail SMTP Server account credentials are needed...");
-                    // string smtpServer = Server(ConsoleE.ReadEnumOption<ServerOption>());
-                    string smtpServer = Server(ServerOption.GMail);
-                    string user = ConsoleE.ReadEMail("User");
+                    Console.WriteLine($"A SMTP Server account credentials are needed...");
+                    string smtpServer = Server(ConsoleE.ReadEnumOption<ServerOption>());
+                    string mail = ConsoleE.ReadEMail("Mail");
                     string passWord = ConsoleE.ReadPassword("Password");
                     credentials = new SmtpServerCredentials()
                     {
+                        Name = "Juan José Guarinos IES Doctor Balmis",
                         Host = smtpServer,
                         Port = 587,
-                        User = user,
+                        Mail = mail,
                         PassWord = passWord,
                         EnableSSL = true
                     };
@@ -129,7 +131,8 @@ namespace AssessmentTools.Utilities
         {
             return $"Host: {Host}\n" +
                    $"Port: {Port:D}\n" +
-                   $"Host: {User}\n" +
+                   $"User: {Name}\n" +
+                   $"Host: {Mail}\n" +
                    $"Pass: {PassWord}\n" +
                    $" SSL: {EnableSSL}";
         }
@@ -140,7 +143,8 @@ namespace AssessmentTools.Utilities
             {
                 Host = Host,
                 Port = Port,
-                User = User,
+                Mail = Mail,
+                Name = Name,
                 PassWord = PassWord,
                 EnableSSL = EnableSSL
             };

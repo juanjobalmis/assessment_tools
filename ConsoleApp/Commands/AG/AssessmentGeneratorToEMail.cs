@@ -69,7 +69,7 @@ namespace AssessmentTools.Commands.AG
                     var student = studentsData.Find(s => s.Name.CompareTo(studentName) == 0);
                     if (verbose)
                         Console.Write($"Sending {assignmentName} assessment for {student.Name} to {student.Mail}...");
-                    mailSender.Send(student.Mail, assignmentName, SheetToHtml.Convert(b.MainSheet));
+                    mailSender.Send(student.Name, student.Mail, assignmentName, SheetToHtml.Convert(b.MainSheet));
                     if (verbose)
                         Console.WriteLine("OK");
                 }
@@ -107,7 +107,7 @@ namespace AssessmentTools.Commands.AG
                     var student = studentsData.Find(s => s.Name.CompareTo(studentName) == 0);
                     if (verbose)
                         Console.Write($"Sending {assignmentName} assessment summary for {student.Name} to {student.Mail}...");
-                    mailSender.Send(student.Mail, assignmentName, SheetToHtml.Convert(b.MainSheet));
+                    mailSender.Send(student.Name, student.Mail, assignmentName, SheetToHtml.Convert(b.MainSheet));
                     b.Dispose();
                     if (verbose)
                         Console.WriteLine("OK");
