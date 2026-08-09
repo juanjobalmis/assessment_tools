@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using OfficeOpenXml.Export.ToDataTable;
 
@@ -44,6 +44,11 @@ namespace AssessmentTools.Commands
                     CommandOptions = new QuizGeneratorOptions(mainArguments);
                     break;
 
+                case TestProcessorOptions.COMMAND:
+                case TestProcessorOptions.COMMAND_EXTENDED:
+                    CommandOptions = new TestProcessorOptions(mainArguments);
+                    break;
+
                 case "--help":
                     throw new CommandException(this);
                 default:
@@ -62,6 +67,8 @@ namespace AssessmentTools.Commands
                 $"\t\t\t * To generate an assessment report from a rubrics folder.\n" +
                 $"\t\t{QuizGeneratorOptions.COMMAND} ({QuizGeneratorOptions.COMMAND_EXTENDED}):\n" +
                 $"\t\t\t * To generate a quiz from YAML format.\n" +
+                $"\t\t{TestProcessorOptions.COMMAND} ({TestProcessorOptions.COMMAND_EXTENDED}):\n" +
+                $"\t\t\t * To process student unit tests and generate assessment rubrics.\n" +
                 $"\nType for more information: {program} <command> --help\n";
         }
 

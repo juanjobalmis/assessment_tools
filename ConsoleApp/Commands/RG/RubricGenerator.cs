@@ -171,7 +171,7 @@ namespace AssessmentTools.Commands
                     if (testing)
                         throw new GeneratorException(message);
 
-                    if (AskForValidation($"{testing}\nDou you want to remove it?"))
+                    if (AskForValidation($"{message}\nAre you sure, you are correcting this group????\nDou you want to remove it?"))
                     {
                         Console.WriteLine($"Removing {folders[i]} ...");
                         Directory.Delete(folders[i], true);

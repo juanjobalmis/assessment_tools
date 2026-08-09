@@ -1,4 +1,4 @@
-﻿using OfficeOpenXml;
+using OfficeOpenXml;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -94,6 +94,11 @@ namespace SheetWrapper
             if (namedStyle != null && sheet.Workbook.Styles.NamedStyles.FirstOrDefault(s => s.Name == namedStyle) != default)
                 horizontalRange.StyleName = namedStyle;
             horizontalRange.LoadFromCollection(data);
+        }
+
+        public void Calculate()
+        {
+            sheet.Calculate();
         }
 
         internal Sheet(ExcelWorksheet sheet)

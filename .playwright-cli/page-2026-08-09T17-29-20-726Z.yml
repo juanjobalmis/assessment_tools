@@ -1,0 +1,2577 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - text: "Es noticia:"
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "Carrera MotoGP" [ref=e7] [cursor=pointer]:
+          - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/05_0502_20260809_12_1-directo.html
+      - listitem [ref=e8]:
+        - link "Barcelona" [ref=e9] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/barcelona/2026/08/09/barca-prisa-espera-pronto-desenlace-fichaje-rodri-salida-ferran-torres.html
+      - listitem [ref=e10]:
+        - link "Clasificación MotoGP" [ref=e11] [cursor=pointer]:
+          - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/asi-queda-clasificacion-motogp-2026-lider-jorge-martin-escapa-semana-tripletes-aprilia.html
+      - listitem [ref=e12]:
+        - link "Mercado de fichajes" [ref=e13] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/mercado-fichajes/2026/08/09/6a78218bb364eacdc8661a60-directo.html
+      - listitem [ref=e14]:
+        - link "Marc Márquez" [ref=e15] [cursor=pointer]:
+          - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-gana-jorge-martin-lider-marc-marquez-sufre.html
+      - listitem [ref=e16]:
+        - link "Guardiola" [ref=e17] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/2026/08/09/paolo-maldini-guardiola-estuvo-cerca-entrenar-italia-empezo-escribir-alineaciones.html
+      - listitem [ref=e18]:
+        - link "Maresca" [ref=e19] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/premier-league/2026/08/09/maresca-habla-claro-sobre-rodri-viernes-estara-mancester.html
+      - listitem [ref=e20]:
+        - link "Perfil etapa Tour de Francia hoy" [ref=e21] [cursor=pointer]:
+          - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/etapa-9-tour-francia-femenino-recorrido-perfil-horario-ver-hoy-tv-online.html
+      - listitem [ref=e22]:
+        - link "Chelsea dónde ver" [ref=e23] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/2026/08/09/johor-chelsea-horario-ver-hoy-tv-partido-amistoso-pretemporada-xabi-alonso.html
+      - listitem [ref=e24]:
+        - link "Athletic dónde ver" [ref=e25] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/athletic/2026/08/09/marsella-athletic-horario-ver-hoy-tv-partido-amistoso-pretemporada.html
+      - listitem [ref=e26]:
+        - link "Jódar cuándo juega" [ref=e27] [cursor=pointer]:
+          - /url: https://www.marca.com/tenis/2026/08/09/jodar-fils-horario-ver-hoy-tv-partido-cuartos-masters-1000-canada.html
+      - listitem [ref=e28]:
+        - link "Tour de Francia" [ref=e29] [cursor=pointer]:
+          - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/ocho-segundos-decidir-tour-final-sonado-vollering-muerde-movistar-suena-blasi-aprieta.html
+      - listitem [ref=e30]:
+        - link "Partidos de hoy" [ref=e31] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/2026/08/09/partidos-hoy-domingo-9-agosto-horario-ver-tv-online.html
+      - listitem [ref=e32]:
+        - link "Jódar" [ref=e33] [cursor=pointer]:
+          - /url: https://www.marca.com/tenis/masters-1000-canada/2026/08/09/rafa-jodar-gasolina-rato-arrolla-lehecka-canada.html
+      - listitem [ref=e34]:
+        - link "Ramón Pérez de Ayala" [ref=e35] [cursor=pointer]:
+          - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/ramon-perez-ayala-escritor-estafa-enorme-toma-nombre-decente.html
+      - listitem [ref=e36]:
+        - link "Eclipse" [ref=e37] [cursor=pointer]:
+          - /url: https://www.marca.com/tiramillas/ciencia/2026/08/09/rafael-sebastian-coordinador-operativo-eclipse-comunitat-valenciana-eclipse-ve-casa-te-muevas-puedes-perdertelo-carretera.html
+      - listitem [ref=e38]:
+        - link "Toros hoy" [ref=e39] [cursor=pointer]:
+          - /url: https://www.marca.com/toros/2026/08/09/toros-hoy-domingo-9-agosto-corridas-cartel-torea-horario-ver-tv.html
+      - listitem [ref=e40]:
+        - link "Murakami" [ref=e41] [cursor=pointer]:
+          - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/haruki-murakami-escritor-nuestra-vida-imperfecta-cosas-inutiles-son-medida-necesarias.html
+      - listitem [ref=e42]:
+        - link "Partidos hoy" [ref=e43] [cursor=pointer]:
+          - /url: https://www.marca.com/resultados/futbol.html
+      - listitem [ref=e44]:
+        - link "Precio luz hoy" [ref=e45] [cursor=pointer]:
+          - /url: https://www.marca.com/tiramillas/economia/2026/08/09/precio-luz-horas-hoy-domingo-9-agosto-cuando-mas-barata-mas-cara-dia.html
+  - banner [ref=e46]:
+    - generic [ref=e48]:
+      - link "Portada de Marca" [ref=e51] [cursor=pointer]:
+        - /url: https://www.marca.com
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - link [ref=e63] [cursor=pointer]:
+            - /url: https://www.marca.com/multimedia/primeras/26/08/0809.html?intcmp=BOTONPORTADA&s_kw=portada-del-dia
+            - img "El City echa agua fría con Rodri" [ref=e64]
+            - strong [ref=e65]: La portada de hoy
+        - listitem [ref=e66]:
+          - link [ref=e67] [cursor=pointer]:
+            - /url: https://www.marca.com/radio.html?intcmp=BOTONPORTADA&s_kw=radiomarca
+            - strong [ref=e76]: Radio MARCA
+        - listitem [ref=e77]:
+          - link [ref=e78] [cursor=pointer]:
+            - /url: https://cuidateplus.marca.com
+            - strong [ref=e85]: CuídatePlus
+      - complementary [ref=e86]:
+        - generic "Selector de ediciones" [ref=e87]:
+          - button "Edición seleccionada España" [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]: Edición seleccionada
+            - text: España
+        - list [ref=e94]:
+          - listitem [ref=e95]:
+            - link "Hazte socio de CLUB MARCA" [ref=e96] [cursor=pointer]:
+              - /url: https://www.marca.com/club-marca.html
+          - listitem [ref=e111] [cursor=pointer]:
+            - link "Iniciar sesión" [ref=e112]:
+              - /url: "#"
+    - navigation [ref=e120]:
+      - list [ref=e121]:
+        - listitem [ref=e122]:
+          - link "Fútbol" [ref=e123] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol.html
+        - listitem [ref=e125]:
+          - link "Baloncesto" [ref=e126] [cursor=pointer]:
+            - /url: https://www.marca.com/baloncesto.html
+        - listitem [ref=e128]:
+          - link "Motor" [ref=e129] [cursor=pointer]:
+            - /url: https://www.marca.com/motor.html
+        - listitem [ref=e131]:
+          - link "Polideportivo" [ref=e132] [cursor=pointer]:
+            - /url: https://www.marca.com/polideportivo.html
+        - listitem [ref=e134]:
+          - link "Coches" [ref=e135] [cursor=pointer]:
+            - /url: https://www.marca.com/coches-y-motos.html
+        - listitem [ref=e137]:
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Última hora" [ref=e140] [cursor=pointer]:
+                - /url: https://www.marca.com/ultimas-noticias.html
+            - listitem [ref=e141]:
+              - text: /
+              - link "MARCA Entradas" [ref=e142] [cursor=pointer]:
+                - /url: https://entradas.marca.com/
+            - listitem [ref=e143]:
+              - text: /
+              - link "Agenda TV" [ref=e144] [cursor=pointer]:
+                - /url: https://www.marca.com/programacion-tv.html
+        - listitem [ref=e145]:
+          - generic [ref=e146] [cursor=pointer]: Más
+    - menu "Equipos LALIGA EA Sports" [ref=e149]:
+      - menuitem "Alavés" [ref=e150] [cursor=pointer]
+      - menuitem "Athletic Club" [ref=e154] [cursor=pointer]
+      - menuitem "Atlético de Madrid" [ref=e158] [cursor=pointer]
+      - menuitem "Barcelona" [ref=e162] [cursor=pointer]
+      - menuitem "Betis" [ref=e166] [cursor=pointer]
+      - menuitem "Celta de Vigo" [ref=e170] [cursor=pointer]
+      - menuitem "Deportivo" [ref=e174] [cursor=pointer]
+      - menuitem "Elche" [ref=e178] [cursor=pointer]
+      - menuitem "Espanyol" [ref=e182] [cursor=pointer]
+      - menuitem "Getafe" [ref=e186] [cursor=pointer]
+      - menuitem "Levante" [ref=e190] [cursor=pointer]
+      - menuitem "Málaga" [ref=e194] [cursor=pointer]
+      - menuitem "Osasuna" [ref=e198] [cursor=pointer]
+      - menuitem "Racing de Santander" [ref=e202] [cursor=pointer]
+      - menuitem "Rayo Vallecano" [ref=e206] [cursor=pointer]
+      - menuitem "Real Madrid" [ref=e210] [cursor=pointer]
+      - menuitem "Real Sociedad" [ref=e214] [cursor=pointer]
+      - menuitem "Sevilla" [ref=e218] [cursor=pointer]
+      - menuitem "Valencia" [ref=e222] [cursor=pointer]
+      - menuitem "Villareal" [ref=e226] [cursor=pointer]
+  - main [ref=e230]:
+    - heading "Noticias de Portada" [level=1] [ref=e238]
+    - region "Carrusel de competiciones" [ref=e245]:
+      - generic [ref=e246]:
+        - generic [ref=e247]: "Resultados:"
+        - combobox "Resultados:" [ref=e248]:
+          - option "Todos" [selected]
+          - option "Fútbol"
+          - option "Primeira Liga Portugal"
+          - option "Amistosos clubes"
+          - option "Liga Boliviana"
+          - option "Copa Banco del Pacífico"
+          - option "Tenis"
+          - option "Masters 1000 Canadá"
+          - option "Motor"
+          - option "MotoGP"
+          - option "Moto2"
+          - option "Moto3"
+          - text: aaa
+      - generic [ref=e249]:
+        - button "Anterior" [ref=e250] [cursor=pointer]
+        - generic [ref=e255]:
+          - tablist "Competiciones" [ref=e256]:
+            - tab "Primeira Liga Portugal" [ref=e257]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: Primeira Liga Portugal
+                - tablist "Primeira Liga Portugal" [ref=e260]:
+                  - tab [ref=e261]:
+                    - 'generic "Partido: Porto Contra Alverca" [ref=e262]':
+                      - link "Porto - Alverca" [ref=e263] [cursor=pointer]:
+                        - /url: https://www.marca.com/futbol/primeira-liga-portugal/porto-alverca/2026/08/09/01_0110_20260809_201_3531-directo.html?intcmp=MODCARR01&s_kw=1
+                      - generic [ref=e266]:
+                        - generic [ref=e267]: "Estado:"
+                        - text: 1ª parte
+                      - table "Marcador" [ref=e268]:
+                        - row [ref=e269]:
+                          - rowheader "Porto" [ref=e270]
+                          - cell "1" [ref=e272]
+                        - row [ref=e273]:
+                          - rowheader "Alverca" [ref=e274]
+                          - cell "0" [ref=e276]
+                  - tab [ref=e277]:
+                    - 'generic "Partido: Moreirense Contra Braga" [ref=e278]':
+                      - generic [ref=e279]: 21:30
+                      - table "Marcador" [ref=e281]:
+                        - row [ref=e282]:
+                          - rowheader [ref=e283]:
+                            - link "Moreirense" [ref=e285] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/moreirense/ficha-equipo/C3536.html
+                          - cell "-" [ref=e286]
+                        - row [ref=e287]:
+                          - rowheader [ref=e288]:
+                            - link "Braga" [ref=e290] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/sp-braga/ficha-equipo/C372.html
+                          - cell "-" [ref=e291]
+                  - tab [ref=e292]:
+                    - 'generic "Partido: Benfica Contra Académico" [ref=e293]':
+                      - generic [ref=e294]: 21:30
+                      - table "Marcador" [ref=e296]:
+                        - row [ref=e297]:
+                          - rowheader [ref=e298]:
+                            - link "Benfica" [ref=e300] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/benfica/ficha-equipo/C251.html
+                          - cell "-" [ref=e301]
+                        - row [ref=e302]:
+                          - rowheader [ref=e303]:
+                            - link "Académico" [ref=e305] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/academico-de-viseu/ficha-equipo/C3530.html
+                          - cell "-" [ref=e306]
+                  - tab [ref=e307]:
+                    - 'generic "Partido: Gil Vicente Contra Rio Ave" [ref=e308]':
+                      - generic [ref=e309]: 21:30
+                      - table "Marcador" [ref=e311]:
+                        - row [ref=e312]:
+                          - rowheader [ref=e313]:
+                            - link "Gil Vicente" [ref=e315] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/gil-vicente/ficha-equipo/C666.html
+                          - cell "-" [ref=e316]
+                        - row [ref=e317]:
+                          - rowheader [ref=e318]:
+                            - link "Rio Ave" [ref=e320] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/rio-ave/ficha-equipo/C2847.html
+                          - cell "-" [ref=e321]
+            - tab "Amistosos clubes" [ref=e322]:
+              - generic [ref=e323]:
+                - generic [ref=e324]: Amistosos clubes
+                - tablist "Amistosos clubes" [ref=e325]:
+                  - tab [ref=e326]:
+                    - 'generic "Partido: M. City Contra Atlético" [ref=e327]':
+                      - link "M. City - Atlético" [ref=e328] [cursor=pointer]:
+                        - /url: https://www.marca.com/mx/futbol/mexicanos-mundo/cronica/2026/08/09/atletico-cae-city-obed-vargas-titular.html?intcmp=MODCARR01&s_kw=5
+                      - generic [ref=e331]:
+                        - generic [ref=e332]: "Estado:"
+                        - text: Finalizado
+                      - table "Marcador" [ref=e333]:
+                        - row [ref=e334]:
+                          - rowheader "M. City" [ref=e335]
+                          - cell "3" [ref=e337]
+                        - row [ref=e338]:
+                          - rowheader "Atlético" [ref=e339]
+                          - cell "1" [ref=e341]
+                  - tab [ref=e342]:
+                    - 'generic "Partido: Johor Darul Ta''zim Contra Chelsea" [ref=e343]':
+                      - generic [ref=e345]:
+                        - generic [ref=e346]: "Estado:"
+                        - text: Finalizado
+                      - table "Marcador" [ref=e347]:
+                        - row [ref=e348]:
+                          - rowheader "Johor Darul Ta'zim" [ref=e349]
+                          - cell "3" [ref=e351]
+                        - row [ref=e352]:
+                          - rowheader [ref=e353]:
+                            - link "Chelsea" [ref=e355] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/chelsea/ficha-equipo/C8.html
+                          - cell "3" [ref=e356]
+                  - tab [ref=e357]:
+                    - 'generic "Partido: Liverpool Contra Monaco" [ref=e358]':
+                      - generic [ref=e360]:
+                        - generic [ref=e361]: "Estado:"
+                        - text: Finalizado
+                      - table "Marcador" [ref=e362]:
+                        - row [ref=e363]:
+                          - rowheader [ref=e364]:
+                            - link "Liverpool" [ref=e366] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/liverpool/ficha-equipo/C14.html
+                          - cell "2" [ref=e367]
+                        - row [ref=e368]:
+                          - rowheader [ref=e369]:
+                            - link "Monaco" [ref=e371] [cursor=pointer]:
+                              - /url: https://www.marca.com/resultados/futbol/monaco/ficha-equipo/C146.html
+                          - cell "3" [ref=e372]
+            - tab "Liga Boliviana" [ref=e373]:
+              - generic [ref=e374]:
+                - generic [ref=e375]: Liga Boliviana
+                - tablist "Liga Boliviana" [ref=e376]:
+                  - tab [ref=e377]:
+                    - 'generic "Partido: Club Aurora Contra Bolívar" [ref=e378]':
+                      - generic [ref=e380]:
+                        - generic [ref=e381]: "Estado:"
+                        - text: Finalizado
+                      - table "Marcador" [ref=e382]:
+                        - row [ref=e383]:
+                          - rowheader "Club Aurora" [ref=e384]
+                          - cell "2" [ref=e386]
+                        - row [ref=e387]:
+                          - rowheader "Bolívar" [ref=e388]
+                          - cell "4" [ref=e390]
+                  - tab [ref=e391]:
+                    - 'generic "Partido: GVSJ Contra Always Ready" [ref=e392]':
+                      - generic [ref=e393]: 21:00
+                      - table "Marcador" [ref=e395]:
+                        - row [ref=e396]:
+                          - rowheader "GVSJ" [ref=e397]
+                          - cell "-" [ref=e399]
+                        - row [ref=e400]:
+                          - rowheader "Always Ready" [ref=e401]
+                          - cell "-" [ref=e403]
+                  - tab [ref=e404]:
+                    - 'generic "Partido: Real Potosí Contra Club Blooming" [ref=e405]':
+                      - generic [ref=e406]: 23:15
+                      - table "Marcador" [ref=e408]:
+                        - row [ref=e409]:
+                          - rowheader "Real Potosí" [ref=e410]
+                          - cell "-" [ref=e412]
+                        - row [ref=e413]:
+                          - rowheader "Club Blooming" [ref=e414]
+                          - cell "-" [ref=e416]
+            - tab "Copa Banco del Pacífico" [ref=e417]:
+              - generic [ref=e418]:
+                - generic [ref=e419]: Copa Banco del Pacífico
+                - tablist "Copa Banco del Pacífico" [ref=e420]:
+                  - tab [ref=e421]:
+                    - 'generic "Partido: Barcelona Contra Macará" [ref=e422]':
+                      - generic [ref=e424]:
+                        - generic [ref=e425]: "Estado:"
+                        - text: Finalizado
+                      - table "Marcador" [ref=e426]:
+                        - row [ref=e427]:
+                          - rowheader "Barcelona" [ref=e428]
+                          - cell "1" [ref=e430]
+                        - row [ref=e431]:
+                          - rowheader "Macará" [ref=e432]
+                          - cell "2" [ref=e434]
+                  - tab [ref=e435]:
+                    - 'generic "Partido: Delfín Contra Orense" [ref=e436]':
+                      - generic [ref=e437]: 23:00
+                      - table "Marcador" [ref=e439]:
+                        - row [ref=e440]:
+                          - rowheader "Delfín" [ref=e441]
+                          - cell "-" [ref=e443]
+                        - row [ref=e444]:
+                          - rowheader "Orense" [ref=e445]
+                          - cell "-" [ref=e447]
+          - tablist "Competiciones" [ref=e448]:
+            - tab "Masters 1000 Canadá" [ref=e449]:
+              - generic [ref=e450]:
+                - generic [ref=e451]: Masters 1000 Canadá
+                - tablist "Masters 1000 Canadá" [ref=e452]:
+                  - 'tab "Estado: Finalizado Marcador" [ref=e453]':
+                    - generic [ref=e454]:
+                      - generic [ref=e456]:
+                        - generic [ref=e457]: "Estado:"
+                        - generic [ref=e458]: Finalizado
+                      - table "Marcador" [ref=e459]:
+                        - generic [ref=e460]:
+                          - row [ref=e461]:
+                            - rowheader "Jiri Lehecka" [ref=e462]
+                            - generic [ref=e465]:
+                              - cell "Set 1:" [ref=e466]: "3"
+                              - cell "Set 2:" [ref=e467]: "3"
+                          - row [ref=e468]:
+                            - rowheader "Rafa Jódar" [ref=e469]
+                            - generic [ref=e472]:
+                              - cell "Gana Set 1:" [ref=e473]: "6"
+                              - cell "Gana Set 2:" [ref=e474]: "6"
+                  - 'tab "Estado: Finalizado Marcador" [ref=e475]':
+                    - generic [ref=e476]:
+                      - generic [ref=e478]:
+                        - generic [ref=e479]: "Estado:"
+                        - generic [ref=e480]: Finalizado
+                      - table "Marcador" [ref=e481]:
+                        - generic [ref=e482]:
+                          - row [ref=e483]:
+                            - rowheader "Arthur Fils" [ref=e484]
+                            - generic [ref=e487]:
+                              - cell "Gana Set 1:" [ref=e488]: "6"
+                              - cell "Gana Set 2:" [ref=e489]: 7(10)
+                          - row [ref=e490]:
+                            - rowheader "Cameron Norrie" [ref=e491]
+                            - generic [ref=e494]:
+                              - cell "Set 1:" [ref=e495]: "2"
+                              - cell "Set 2:" [ref=e496]: 6(8)
+                  - 'tab "Estado: Suspendido Marcador" [ref=e497]':
+                    - generic [ref=e498]:
+                      - generic [ref=e500]:
+                        - generic [ref=e501]: "Estado:"
+                        - generic [ref=e502]: Suspendido
+                      - table "Marcador" [ref=e503]:
+                        - generic [ref=e504]:
+                          - row [ref=e505]:
+                            - rowheader "Tallon Griekspoor" [ref=e506]
+                            - cell "Set 1:" [ref=e510]: "3"
+                          - row [ref=e511]:
+                            - rowheader "Daniel Mérida Aguilar" [ref=e512]
+                            - cell "Set 1:" [ref=e516]: "6"
+                  - 'tab "Estado Comienza a las: 20:00 Marcador" [ref=e517]':
+                    - generic [ref=e518]:
+                      - generic [ref=e520]:
+                        - generic "Estado" [ref=e521]: "Estado: No comenzado"
+                        - generic [ref=e522]: "Comienza a las:"
+                        - generic [ref=e523]: 20:00
+                      - table "Marcador" [ref=e524]:
+                        - generic [ref=e525]:
+                          - row [ref=e526]:
+                            - rowheader "Learner Tien" [ref=e527]
+                            - generic [ref=e530]:
+                              - cell "Set 1:" [ref=e531]: "-"
+                              - cell "Set 2:" [ref=e532]: "-"
+                              - cell "Set 3:" [ref=e533]: "-"
+                          - row [ref=e534]:
+                            - rowheader "Thiago Agustin Tirante" [ref=e535]
+                            - generic [ref=e538]:
+                              - cell "Set 1:" [ref=e539]: "-"
+                              - cell "Set 2:" [ref=e540]: "-"
+                              - cell "Set 3:" [ref=e541]: "-"
+          - tablist "Competiciones" [ref=e542]:
+            - tab "MotoGP" [ref=e543]:
+              - generic [ref=e544]:
+                - generic [ref=e545]: MotoGP
+                - tablist "MotoGP" [ref=e546]:
+                  - tab "GP de Gran Bretaña, Carrera" [ref=e547]:
+                    - generic "GP de Gran Bretaña, Carrera - Silverstone Circuit" [ref=e548]:
+                      - generic [ref=e549]:
+                        - generic [ref=e550]: GP de Gran Bretaña, Carrera
+                        - generic [ref=e554]:
+                          - generic [ref=e555]:
+                            - generic [ref=e556]: "Estado:"
+                            - text: Finalizado
+                          - text: "-"
+                      - table [ref=e557]:
+                        - rowgroup [ref=e558]:
+                          - row [ref=e559]:
+                            - cell "1" [ref=e560]
+                            - cell [ref=e561]
+                            - cell "Raúl Fernández" [ref=e562]
+                            - cell "00:39:45.930" [ref=e563]
+                          - row [ref=e564]:
+                            - cell "2" [ref=e565]
+                            - cell [ref=e566]
+                            - cell "Jorge Martín" [ref=e567]
+                            - cell "+00:00:02.538" [ref=e568]
+                          - row [ref=e569]:
+                            - cell "3" [ref=e570]
+                            - cell [ref=e571]
+                            - cell "Marco Bezzecchi" [ref=e572]
+                            - cell "+00:00:03.393" [ref=e573]
+            - tab "Moto2" [ref=e574]:
+              - generic [ref=e575]:
+                - generic [ref=e576]: Moto2
+                - tablist "Moto2" [ref=e577]:
+                  - tab "GP de Gran Bretaña, Carrera" [ref=e578]:
+                    - generic "GP de Gran Bretaña, Carrera - Silverstone Circuit" [ref=e579]:
+                      - generic [ref=e580]:
+                        - generic [ref=e581]: GP de Gran Bretaña, Carrera
+                        - generic [ref=e585]:
+                          - generic [ref=e586]:
+                            - generic [ref=e587]: "Estado:"
+                            - text: Finalizado
+                          - text: "-"
+                      - table [ref=e588]:
+                        - rowgroup [ref=e589]:
+                          - row [ref=e590]:
+                            - cell "1" [ref=e591]
+                            - cell [ref=e592]
+                            - cell "Filip Salac" [ref=e593]
+                            - cell "00:35:01.869" [ref=e594]
+                          - row [ref=e595]:
+                            - cell "2" [ref=e596]
+                            - cell [ref=e597]
+                            - cell "Iván Ortola" [ref=e598]
+                            - cell "+00:00:00.303" [ref=e599]
+                          - row [ref=e600]:
+                            - cell "3" [ref=e601]
+                            - cell [ref=e602]
+                            - cell "Alex Escrig" [ref=e603]
+                            - cell "+00:00:00.652" [ref=e604]
+          - link "Ver todo" [ref=e606] [cursor=pointer]:
+            - /url: https://www.marca.com/resultados.html?intcmp=MODCARR01&s_kw=final
+        - link "Ver todo" [ref=e610] [cursor=pointer]:
+          - /url: https://www.marca.com/resultados.html?intcmp=MODCARR01&s_kw=superior
+        - button "Siguiente" [ref=e614] [cursor=pointer]
+    - generic [ref=e622]:
+      - article [ref=e625]:
+        - generic [ref=e626]:
+          - figure [ref=e628]:
+            - img "sdfdffsdfsdfsd" [ref=e630]
+          - generic [ref=e631]:
+            - generic [ref=e632]: mercado de fichajes
+            - link [ref=e635] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/2026/08/09/nadie-atreve-kees-smit-descarto.html
+              - 'heading "Nadie se atreve con Kees Smit: \"Ya no lo descarto\"" [level=2] [ref=e636]'
+            - generic [ref=e637]:
+              - list:
+                - listitem:
+                  - generic [ref=e638]:
+                    - generic [ref=e639]: "Redacción:"
+                    - text: RODRIGO G. PASCUAL
+              - link "121 comentarios" [ref=e640] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/nadie-atreve-kees-smit-descarto.html#ancla_comentarios
+                - generic [ref=e645]:
+                  - text: "121"
+                  - generic [ref=e646]: comentarios
+        - link [ref=e647] [cursor=pointer]:
+          - /url: https://www.marca.com/futbol/2026/08/09/nadie-atreve-kees-smit-descarto.html
+          - generic [ref=e648]: "Nadie se atreve con Kees Smit: \"Ya no lo descarto\""
+      - generic [ref=e649]:
+        - article [ref=e651]:
+          - generic [ref=e652]:
+            - figure [ref=e654]:
+              - img "sdffsfdfsd" [ref=e656]
+            - generic [ref=e657]:
+              - generic [ref=e658]: Barça
+              - link [ref=e661] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/barcelona/2026/08/09/barca-prisa-espera-pronto-desenlace-fichaje-rodri-salida-ferran-torres.html
+                - heading "Llegan las prisas a Barcelona" [level=2] [ref=e662]
+              - generic [ref=e663]:
+                - list:
+                  - listitem:
+                    - generic [ref=e664]:
+                      - generic [ref=e665]: "Redacción:"
+                      - text: M. CARMEN TORRES
+                - link "466 comentarios" [ref=e666] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/barcelona/2026/08/09/barca-prisa-espera-pronto-desenlace-fichaje-rodri-salida-ferran-torres.html#ancla_comentarios
+                  - generic [ref=e671]:
+                    - text: "466"
+                    - generic [ref=e672]: comentarios
+          - link [ref=e673] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol/barcelona/2026/08/09/barca-prisa-espera-pronto-desenlace-fichaje-rodri-salida-ferran-torres.html
+            - generic [ref=e674]: Llegan las prisas a Barcelona
+        - article [ref=e676]:
+          - generic [ref=e677]:
+            - figure [ref=e679]:
+              - img "Sophie Cunningham, de las Fever, provocó el incendio con sus explosivas declaraciones." [ref=e681]
+            - generic [ref=e682]:
+              - generic [ref=e683]: Baloncesto
+              - link [ref=e686] [cursor=pointer]:
+                - /url: https://www.marca.com/baloncesto/2026/08/09/wnba-borde-incendio-batalla-trans.html
+                - heading "La WNBA, al borde del incendio por la batalla trans" [level=2] [ref=e687]
+              - generic [ref=e688]:
+                - list:
+                  - listitem:
+                    - generic [ref=e689]:
+                      - generic [ref=e690]: "Redacción:"
+                      - text: JOSÉ LUIS MARTÍNEZ
+                - link "0 comentarios" [ref=e691] [cursor=pointer]:
+                  - /url: https://www.marca.com/baloncesto/2026/08/09/wnba-borde-incendio-batalla-trans.html#ancla_comentarios
+                  - generic [ref=e696]:
+                    - text: "0"
+                    - generic [ref=e697]: comentarios
+          - link [ref=e698] [cursor=pointer]:
+            - /url: https://www.marca.com/baloncesto/2026/08/09/wnba-borde-incendio-batalla-trans.html
+            - generic [ref=e699]: La WNBA, al borde del incendio por la batalla trans
+        - article [ref=e701]:
+          - generic [ref=e702]:
+            - figure [ref=e704]:
+              - link [ref=e705] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-gana-jorge-martin-lider-marc-marquez-sufre.html
+                - img "Raúl Fernández, en Silverstone." [ref=e707]
+                - img "Vídeo" [ref=e709]
+            - generic [ref=e713]:
+              - generic [ref=e714]: GP Gran Bretaña MotoGP
+              - link [ref=e717] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-gana-jorge-martin-lider-marc-marquez-sufre.html
+                - heading "Raúl Fernández gana, Jorge Martín es más líder y Marc Márquez sufre" [level=2] [ref=e718]
+              - generic [ref=e719]:
+                - list:
+                  - listitem:
+                    - generic [ref=e720]:
+                      - generic [ref=e721]: "Redacción:"
+                      - text: JAIME MARTÍN
+                - link "89 comentarios" [ref=e722] [cursor=pointer]:
+                  - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-gana-jorge-martin-lider-marc-marquez-sufre.html#ancla_comentarios
+                  - generic [ref=e727]:
+                    - text: "89"
+                    - generic [ref=e728]: comentarios
+          - link [ref=e729] [cursor=pointer]:
+            - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-gana-jorge-martin-lider-marc-marquez-sufre.html
+            - generic [ref=e730]: Raúl Fernández gana, Jorge Martín es más líder y Marc Márquez sufre
+          - list "Noticias relacionadas" [ref=e732]:
+            - listitem [ref=e733]:
+              - link "Así está el Mundial" [ref=e734] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/asi-queda-clasificacion-motogp-2026-lider-jorge-martin-escapa-semana-tripletes-aprilia.html
+    - region [ref=e741]
+    - generic [ref=e746]:
+      - generic [ref=e747]:
+        - article [ref=e750]:
+          - generic [ref=e751]:
+            - figure [ref=e753]:
+              - img "Paolo Maldini, a la izquierda, y Pep Guardiola, a la derecha." [ref=e755]
+            - generic [ref=e756]:
+              - generic [ref=e757]: PAOLO MALDINI
+              - link [ref=e760] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/paolo-maldini-guardiola-estuvo-cerca-entrenar-italia-empezo-escribir-alineaciones.html
+                - 'heading "\"Guardiola nos dijo: ''dadme un euro menos de lo que cobraba el último seleccionador y estoy dispuesto''\"" [level=2] [ref=e761]'
+              - generic [ref=e762]:
+                - list:
+                  - listitem:
+                    - generic [ref=e763]:
+                      - generic [ref=e764]: "Redacción:"
+                      - text: JESÚS MATA
+                - link "98 comentarios" [ref=e765] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/2026/08/09/paolo-maldini-guardiola-estuvo-cerca-entrenar-italia-empezo-escribir-alineaciones.html#ancla_comentarios
+                  - generic [ref=e770]:
+                    - text: "98"
+                    - generic [ref=e771]: comentarios
+          - link [ref=e772] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol/2026/08/09/paolo-maldini-guardiola-estuvo-cerca-entrenar-italia-empezo-escribir-alineaciones.html
+            - generic [ref=e773]: "\"Guardiola nos dijo: 'dadme un euro menos de lo que cobraba el último seleccionador y estoy dispuesto'\""
+        - generic [ref=e774]:
+          - article [ref=e777]:
+            - generic [ref=e778]:
+              - figure [ref=e780]
+              - generic [ref=e784]:
+                - generic [ref=e785]: Valencia
+                - link [ref=e788] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/valencia/2026/08/09/salvaje-entrada-gaya-elanga-amistoso-pretemporada-video.html
+                  - heading "La salvaje entrada de Gayà a Elanga en un amistoso de pretemporada" [level=2] [ref=e789]
+                - generic [ref=e790]:
+                  - generic [ref=e792]:
+                    - generic [ref=e793]: Contenido actualizado
+                    - text: Hace 8 horas
+                  - generic [ref=e799]:
+                    - generic [ref=e800]: "Duración del vídeo:"
+                    - text: 0:32 min.
+          - generic [ref=e801]:
+            - article [ref=e803]:
+              - generic [ref=e804]:
+                - figure [ref=e806]:
+                  - img "DOMÍNGUEZ CELEBRA SU GOL." [ref=e808]
+                - generic [ref=e809]:
+                  - generic [ref=e810]: M. CITY 3-1 ATLÉTICO
+                  - link [ref=e813] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/atletico/cronica/2026/08/09/dominguez-nace-kang-in.html
+                    - heading "Domínguez brilla y el Atlético se desinfla ante el nuevo City" [level=2] [ref=e814]
+                  - generic [ref=e815]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e816]:
+                          - generic [ref=e817]: "Redacción:"
+                          - text: ISAAC SUÁREZ
+                    - link "140 comentarios" [ref=e818] [cursor=pointer]:
+                      - /url: https://www.marca.com/futbol/atletico/cronica/2026/08/09/dominguez-nace-kang-in.html#ancla_comentarios
+                      - generic [ref=e823]:
+                        - text: "140"
+                        - generic [ref=e824]: comentarios
+              - link [ref=e825] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/atletico/cronica/2026/08/09/dominguez-nace-kang-in.html
+                - generic [ref=e826]: Domínguez brilla y el Atlético se desinfla ante el nuevo City
+            - article [ref=e828]:
+              - generic [ref=e829]:
+                - figure [ref=e831]:
+                  - img "Hansi Flick, entrenador del Barcelona." [ref=e833]
+                - generic [ref=e834]:
+                  - generic [ref=e835]: Mercado de fichajes
+                  - link [ref=e838] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/mercado-fichajes/2026/08/09/6a78218bb364eacdc8661a60-directo.html
+                    - heading "El City quiere pescar en La Masía" [level=2] [ref=e839]
+                  - generic [ref=e840]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e841]:
+                          - generic [ref=e842]: "Redacción:"
+                          - text: PABLO DEL OLIVO
+              - link [ref=e843] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/mercado-fichajes/2026/08/09/6a78218bb364eacdc8661a60-directo.html
+                - generic [ref=e844]: El City quiere pescar en La Masía
+            - article [ref=e846]:
+              - generic [ref=e847]:
+                - figure [ref=e849]:
+                  - img "Marc Márquez, en Silverstone." [ref=e851]
+                - generic [ref=e852]:
+                  - generic [ref=e853]: GP Gran Bretaña MotoGP
+                  - link [ref=e856] [cursor=pointer]:
+                    - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/marc-marquez-cambia-favorito.html
+                    - 'heading "Marc Márquez cambia: \"No soy el favorito\"" [level=2] [ref=e857]'
+                  - generic [ref=e858]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e859]:
+                          - generic [ref=e860]: "Redacción:"
+                          - text: JAIME MARTÍN
+                    - link "8 comentarios" [ref=e861] [cursor=pointer]:
+                      - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/marc-marquez-cambia-favorito.html#ancla_comentarios
+                      - generic [ref=e866]:
+                        - text: "8"
+                        - generic [ref=e867]: comentarios
+              - link [ref=e868] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/marc-marquez-cambia-favorito.html
+                - generic [ref=e869]: "Marc Márquez cambia: \"No soy el favorito\""
+      - region [ref=e872]
+    - generic [ref=e876]:
+      - heading [level=2] [ref=e878]:
+        - link "Ir a Marca TV" [ref=e881] [cursor=pointer]:
+          - /url: https://www.marca.com/videos.html
+      - generic [ref=e884]:
+        - generic [ref=e885]:
+          - group "1 de 17" [ref=e886]:
+            - article [ref=e887]:
+              - generic [ref=e888]:
+                - figure [ref=e890]:
+                  - img "Jacy, jugador del Coritiba, protagonizó una accidentada celebración tras marcar ante Chapecoense. El futbolista saltó las vallas publicitarias para celebrar el gol, pero terminó cayendo directamente a un túnel del Estadio Couto, sufriendo una lesión que le obligó a ser sustituido. Para colmo, el tanto fue posteriormente anulado por el VAR, convirtiendo la celebración en un momento completamente inesperado y desafortunado." [ref=e892]
+                  - img "Vídeo" [ref=e894]
+                - generic [ref=e898]:
+                  - generic [ref=e899]: Fútbol
+                  - link [ref=e902] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/09/marco-gol-salta-valla-publicitaria-desaparece-terreno-jueg-video.html
+                    - heading "Marca gol, salta la valla publicitaria y desaparece misteriosamente" [level=2] [ref=e903]
+                  - generic [ref=e904]:
+                    - generic [ref=e906]:
+                      - generic [ref=e907]: Contenido actualizado
+                      - text: Hace 7 horas
+                    - generic [ref=e913]:
+                      - generic [ref=e914]: "Duración del vídeo:"
+                      - text: 0:21 min.
+              - link [ref=e915] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/marco-gol-salta-valla-publicitaria-desaparece-terreno-jueg-video.html
+                - generic [ref=e916]: Marca gol, salta la valla publicitaria y desaparece misteriosamente
+          - group "2 de 17" [ref=e917]:
+            - article [ref=e918]:
+              - generic [ref=e919]:
+                - figure [ref=e921]:
+                  - img "Uno de sus mejores amigos deportivamente se acordó en su día más triste." [ref=e923]
+                  - img "Vídeo" [ref=e925]
+                - generic [ref=e929]:
+                  - generic [ref=e930]: Fútbol
+                  - link [ref=e933] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/09/rodrigo-paul-marca-acuerda-amigo-leo-messi-celebracion-video.html
+                    - heading "La dedicatoria de Rodrigo De Paul a Messi tras la muerte de su padre" [level=2] [ref=e934]
+                  - generic [ref=e935]:
+                    - generic [ref=e937]:
+                      - generic [ref=e938]: Contenido actualizado
+                      - text: Hace 8 horas
+                    - generic [ref=e944]:
+                      - generic [ref=e945]: "Duración del vídeo:"
+                      - text: 0:43 min.
+              - link [ref=e946] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/rodrigo-paul-marca-acuerda-amigo-leo-messi-celebracion-video.html
+                - generic [ref=e947]: La dedicatoria de Rodrigo De Paul a Messi tras la muerte de su padre
+          - group "3 de 17" [ref=e948]:
+            - article [ref=e949]:
+              - generic [ref=e950]:
+                - figure [ref=e952]:
+                  - img "La talentosa corredora española sorprende a todos con su arte con las teclas. En la carrera, la catalana sigue escalando puestos." [ref=e954]
+                  - img "Vídeo" [ref=e956]
+                - generic [ref=e960]:
+                  - generic [ref=e961]: Tour de Francia
+                  - link [ref=e964] [cursor=pointer]:
+                    - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/asi-relaja-talentosa-paula-blasi-pleno-tour-francia-show-piano-impresiona-todos-video.html
+                    - 'heading "Así se relaja la talentosa Paula Blasi en pleno Tour de Francia: show al piano que impresiona a todos" [level=2] [ref=e965]'
+                  - generic [ref=e966]:
+                    - generic [ref=e968]:
+                      - generic [ref=e969]: Contenido actualizado
+                      - text: Hace 12 horas
+                    - generic [ref=e975]:
+                      - generic [ref=e976]: "Duración del vídeo:"
+                      - text: 0:30 min.
+              - link [ref=e977] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/asi-relaja-talentosa-paula-blasi-pleno-tour-francia-show-piano-impresiona-todos-video.html
+                - generic [ref=e978]: "Así se relaja la talentosa Paula Blasi en pleno Tour de Francia: show al piano que impresiona a todos"
+          - group "4 de 17" [ref=e979]:
+            - article [ref=e980]:
+              - generic [ref=e981]:
+                - figure [ref=e983]:
+                  - img "El entrenador madridista valoró la victoria ante el Ferencvaros" [ref=e985]
+                  - img "Vídeo" [ref=e987]
+                - generic [ref=e991]:
+                  - generic [ref=e992]: Real Madrid
+                  - link [ref=e995] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/real-madrid/2026/08/09/mourinho-bernardo-importante-pobre-tenido-vacaciones-video.html
+                    - 'heading "Mourinho: \"Bernardo es muy importante, pero el pobre es otro que ha tenido vacaciones\"" [level=2] [ref=e996]'
+                  - generic [ref=e997]:
+                    - generic [ref=e999]:
+                      - generic [ref=e1000]: Contenido actualizado
+                      - text: Hace 7 horas
+                    - generic [ref=e1006]:
+                      - generic [ref=e1007]: "Duración del vídeo:"
+                      - text: 1:28 min.
+              - link [ref=e1008] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/real-madrid/2026/08/09/mourinho-bernardo-importante-pobre-tenido-vacaciones-video.html
+                - generic [ref=e1009]: "Mourinho: \"Bernardo es muy importante, pero el pobre es otro que ha tenido vacaciones\""
+          - group "5 de 17" [ref=e1010]:
+            - article [ref=e1011]:
+              - generic [ref=e1012]:
+                - figure [ref=e1014]:
+                  - img "Jorge Martín ganó el Sprint de MotoGP del Gran Premio de Gran Bretaña, en Silverstone. Empata a Marc con 19 victorias en carreras cortas. El madrileño mandó de principio a fin para ser más líder. Ya le saca 17 puntos a Ogura, 27 a Bezzecchi y 29 a Marc Márquez, que sufrió por el bajón de su goma trasera blanda. Di Giannantonio, a 31." [ref=e1016]
+                  - img "Vídeo" [ref=e1018]
+                - generic [ref=e1022]:
+                  - generic [ref=e1023]: GP Gran Bretaña MotoGP
+                  - link [ref=e1026] [cursor=pointer]:
+                    - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/08/resumen-carrera-sprint-gp-gran-breta-na-i-jorge-martin-arrasa-lider-video.html
+                    - heading "Resumen carrera al sprint del GP de Gran Breta´ña I Jorge Martín arrasa y es más líder" [level=2] [ref=e1027]
+                  - generic [ref=e1028]:
+                    - generic [ref=e1030]:
+                      - generic [ref=e1031]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1037]:
+                      - generic [ref=e1038]: "Duración del vídeo:"
+                      - text: 1:31 min.
+              - link [ref=e1039] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/08/resumen-carrera-sprint-gp-gran-breta-na-i-jorge-martin-arrasa-lider-video.html
+                - generic [ref=e1040]: Resumen carrera al sprint del GP de Gran Breta´ña I Jorge Martín arrasa y es más líder
+          - group "6 de 17" [ref=e1041]:
+            - article [ref=e1042]:
+              - generic [ref=e1043]:
+                - figure [ref=e1045]:
+                  - img "El míster portugués José Mourinho se llevó el cariño de la afición madridista en Budapest. Así fue el recibimiento para disputar el enfrentamiento contra conjunto húngaro en el Ferencváros Stadion en la pretemporada." [ref=e1047]
+                  - img "Vídeo" [ref=e1049]
+                - generic [ref=e1053]:
+                  - generic [ref=e1054]: Real Madrid
+                  - link [ref=e1057] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/real-madrid/2026/08/08/mourinho-querido-budapest-video.html
+                    - heading "Mourinho el más querido en Budapest" [level=2] [ref=e1058]
+                  - generic [ref=e1059]:
+                    - generic [ref=e1061]:
+                      - generic [ref=e1062]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1068]:
+                      - generic [ref=e1069]: "Duración del vídeo:"
+                      - text: 0:27 min.
+              - link [ref=e1070] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/real-madrid/2026/08/08/mourinho-querido-budapest-video.html
+                - generic [ref=e1071]: Mourinho el más querido en Budapest
+          - group "7 de 17" [ref=e1072]:
+            - article [ref=e1073]:
+              - generic [ref=e1074]:
+                - figure [ref=e1076]:
+                  - img "Previo a su llegada a Údine para su enfrentamiento de pretemporada ante el Udinense, en el avión, el arquero polaco bromeó con su nuevo compañero culé Adeyemi. Mostrando mucha admiración y asombro por el delantero alemán." [ref=e1078]
+                  - img "Vídeo" [ref=e1080]
+                - generic [ref=e1084]:
+                  - generic [ref=e1085]: Barça
+                  - link [ref=e1088] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/barcelona/2026/08/08/szczesny-fan-adeyemi-broma-avion-durante-viaje-italia-video.html
+                    - heading "¡Szczęsny el más fan de Adeyemi! La broma en el avión durante su viaje a Italia" [level=2] [ref=e1089]
+                  - generic [ref=e1090]:
+                    - generic [ref=e1092]:
+                      - generic [ref=e1093]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1099]:
+                      - generic [ref=e1100]: "Duración del vídeo:"
+                      - text: 0:24 min.
+              - link [ref=e1101] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/barcelona/2026/08/08/szczesny-fan-adeyemi-broma-avion-durante-viaje-italia-video.html
+                - generic [ref=e1102]: ¡Szczęsny el más fan de Adeyemi! La broma en el avión durante su viaje a Italia
+          - group "8 de 17" [ref=e1103]:
+            - article [ref=e1104]:
+              - generic [ref=e1105]:
+                - figure [ref=e1107]:
+                  - img "El ex central del Newcastle es el nuevo fichaje de los 'Gunners' y así fue la presentación brutal del brasileño." [ref=e1109]
+                  - img "Vídeo" [ref=e1111]
+                - generic [ref=e1115]:
+                  - generic [ref=e1116]: Premier League
+                  - link [ref=e1119] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/premier-league/2026/08/08/aura-vaya-presentacion-bruno-guimaraes-arsenal-video.html
+                    - heading "¡Aura! Vaya presentación de Bruno Guimarães al Arsenal" [level=2] [ref=e1120]
+                  - generic [ref=e1121]:
+                    - generic [ref=e1123]:
+                      - generic [ref=e1124]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1130]:
+                      - generic [ref=e1131]: "Duración del vídeo:"
+                      - text: 0:55 min.
+              - link [ref=e1132] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/premier-league/2026/08/08/aura-vaya-presentacion-bruno-guimaraes-arsenal-video.html
+                - generic [ref=e1133]: ¡Aura! Vaya presentación de Bruno Guimarães al Arsenal
+          - group "9 de 17" [ref=e1134]:
+            - article [ref=e1135]:
+              - generic [ref=e1136]:
+                - figure [ref=e1138]:
+                  - img "Tras la grave lesión en la rodilla derecha a los 69 segundos del primer asalto en su esperado regreso a la UFC frente a Max Holloway durante UFC 329 hasta la operación de rodilla que lo mantendra alejado de los cuadriláteros por un buen tiempo, se ha vuelto viral que nada detiene al peleador irlandés, que pidió a domicilio una bebida energética, en dron." [ref=e1140]
+                  - img "Vídeo" [ref=e1142]
+                - generic [ref=e1146]:
+                  - generic [ref=e1147]: MMA
+                  - link [ref=e1150] [cursor=pointer]:
+                    - /url: https://www.marca.com/mma/2026/08/08/llego-dron-conor-mcgregor-moverse-bebida-video.html
+                    - heading "¡Llegó en un dron! Conor McGregor no puede moverse, pero su bebida sí" [level=2] [ref=e1151]
+                  - generic [ref=e1152]:
+                    - generic [ref=e1154]:
+                      - generic [ref=e1155]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1161]:
+                      - generic [ref=e1162]: "Duración del vídeo:"
+                      - text: 0:58 min.
+              - link [ref=e1163] [cursor=pointer]:
+                - /url: https://www.marca.com/mma/2026/08/08/llego-dron-conor-mcgregor-moverse-bebida-video.html
+                - generic [ref=e1164]: ¡Llegó en un dron! Conor McGregor no puede moverse, pero su bebida sí
+          - group "10 de 17" [ref=e1165]:
+            - article [ref=e1166]:
+              - generic [ref=e1167]:
+                - figure [ref=e1169]:
+                  - img "El delantero español Ferran Torres visitó las instalaciones del los Baltimore Ravens y asistió al entrenamiento para el día a día de los jugadores. El coach le dio una gran recibimiento y también agradeció la presencia del jugador de la segunda estrella de España." [ref=e1171]
+                  - img "Vídeo" [ref=e1173]
+                - generic [ref=e1177]:
+                  - generic [ref=e1178]: NFL
+                  - link [ref=e1181] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/barcelona/2026/08/08/ferran-torres-lleva-familia-nfl-presente-entrenamiento-baltimore-ravens-video.html
+                    - heading "Ferran, un ejemplo de lujo para motivar a los Baltimore Ravens" [level=2] [ref=e1182]
+                  - generic [ref=e1183]:
+                    - generic [ref=e1185]:
+                      - generic [ref=e1186]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1192]:
+                      - generic [ref=e1193]: "Duración del vídeo:"
+                      - text: 2:43 min.
+              - link [ref=e1194] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/barcelona/2026/08/08/ferran-torres-lleva-familia-nfl-presente-entrenamiento-baltimore-ravens-video.html
+                - generic [ref=e1195]: Ferran, un ejemplo de lujo para motivar a los Baltimore Ravens
+          - group "11 de 17" [ref=e1196]:
+            - article [ref=e1197]:
+              - generic [ref=e1198]:
+                - figure [ref=e1200]:
+                  - img "El astro argentino durante la última semana, se le ha visto convivir de manera cotidiana con seguidores en distintos lugares de las calles de Miami. En primer lugar, en un estacionamiento, después en un supermercado y ahora mientras andaba conduciendo." [ref=e1202]
+                  - img "Vídeo" [ref=e1204]
+                - generic [ref=e1208]:
+                  - generic [ref=e1209]: Fútbol
+                  - link [ref=e1212] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/08/dia-cualquiera-messi-detiene-charlar-fanaticos-fueran-amigos-toda-vida-video.html
+                    - heading "Una mañana cualquiera... Y Messi se detiene a charlar contigo como si fuera amigo tuyo de toda la vida" [level=2] [ref=e1213]
+                  - generic [ref=e1214]:
+                    - generic [ref=e1216]:
+                      - generic [ref=e1217]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1223]:
+                      - generic [ref=e1224]: "Duración del vídeo:"
+                      - text: 0:32 min.
+              - link [ref=e1225] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/08/dia-cualquiera-messi-detiene-charlar-fanaticos-fueran-amigos-toda-vida-video.html
+                - generic [ref=e1226]: Una mañana cualquiera... Y Messi se detiene a charlar contigo como si fuera amigo tuyo de toda la vida
+          - group "12 de 17" [ref=e1227]:
+            - article [ref=e1228]:
+              - generic [ref=e1229]:
+                - figure [ref=e1231]:
+                  - img "El último fichaje madridista se ejercitó en solitario en las instalaciones del conjunto blanco" [ref=e1233]
+                  - img "Vídeo" [ref=e1235]
+                - generic [ref=e1239]:
+                  - generic [ref=e1240]: Real Madrid
+                  - link [ref=e1243] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/real-madrid/2026/08/07/asi-primer-dia-diomande-valdebebas-video.html
+                    - heading "Así fue el primer día de Diomande en Valdebebas" [level=2] [ref=e1244]
+                  - generic [ref=e1245]:
+                    - generic [ref=e1247]:
+                      - generic [ref=e1248]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1254]:
+                      - generic [ref=e1255]: "Duración del vídeo:"
+                      - text: 1:15 min.
+              - link [ref=e1256] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/real-madrid/2026/08/07/asi-primer-dia-diomande-valdebebas-video.html
+                - generic [ref=e1257]: Así fue el primer día de Diomande en Valdebebas
+          - group "13 de 17" [ref=e1258]:
+            - article [ref=e1259]:
+              - generic [ref=e1260]:
+                - figure [ref=e1262]:
+                  - 'img "Horas antes de disputar la final del Mundial con España, Lamine Yamal dejó clara la confianza con la que afrontaba el partido. El joven internacional aseguró que no estaba nervioso y reconoció que todavía no era plenamente consciente de que iba a jugar el encuentro más importante de su carrera. Además, confesó que nunca contemplaba la derrota: \"A mi mente no entra perder. No hay posibilidad\", afirmó, asegurando que solo se imaginaba levantando la Copa del Mundo y regresando a España como campeón." [ref=e1264]'
+                  - img "Vídeo" [ref=e1266]
+                - generic [ref=e1270]:
+                  - generic [ref=e1271]: Selección Española de fútbol
+                  - link [ref=e1274] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/seleccion/2026/08/07/mentalidad-campeon-lamine-final-mundial-perder-mi-ment-video.html
+                    - 'heading "Lamine Yamal una hora antes de la final: \"No estoy nervioso, en mi mente no entra perder\"" [level=2] [ref=e1275]'
+                  - generic [ref=e1276]:
+                    - generic [ref=e1278]:
+                      - generic [ref=e1279]: Contenido actualizado
+                      - text: Hace 2 días
+                    - generic [ref=e1285]:
+                      - generic [ref=e1286]: "Duración del vídeo:"
+                      - text: 0:53 min.
+              - link [ref=e1287] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/seleccion/2026/08/07/mentalidad-campeon-lamine-final-mundial-perder-mi-ment-video.html
+                - generic [ref=e1288]: "Lamine Yamal una hora antes de la final: \"No estoy nervioso, en mi mente no entra perder\""
+          - group "14 de 17" [ref=e1289]:
+            - article [ref=e1290]:
+              - generic [ref=e1291]:
+                - figure [ref=e1293]:
+                  - img "En su presentación, Van Bommel no descartó el regreso internacional del portero del Real Madrid" [ref=e1295]
+                  - img "Vídeo" [ref=e1297]
+                - generic [ref=e1301]:
+                  - generic [ref=e1302]: Fútbol
+                  - link [ref=e1305] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/07/nuevo-seleccionador-belgica-sobre-courtois-hablaremos-thibaut-juzgarl-video.html
+                    - 'heading "El nuevo seleccionador de Bélgica sobre Courtois: \"Hablaremos con Thibaut, sin juzgarle\"" [level=2] [ref=e1306]'
+                  - generic [ref=e1307]:
+                    - generic [ref=e1309]:
+                      - generic [ref=e1310]: Contenido actualizado
+                      - text: Hace 1 día
+                    - generic [ref=e1316]:
+                      - generic [ref=e1317]: "Duración del vídeo:"
+                      - text: 1:11 min.
+              - link [ref=e1318] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/07/nuevo-seleccionador-belgica-sobre-courtois-hablaremos-thibaut-juzgarl-video.html
+                - generic [ref=e1319]: "El nuevo seleccionador de Bélgica sobre Courtois: \"Hablaremos con Thibaut, sin juzgarle\""
+          - group "15 de 17" [ref=e1320]:
+            - article [ref=e1321]:
+              - generic [ref=e1322]:
+                - figure [ref=e1324]:
+                  - 'img "Durante sus vacaciones en Colombia: enfundándose la camiseta cafetera... ¡y cantando ''El ritmo que nos une'' con Ryan Castro ante cientos de personas!" [ref=e1326]'
+                  - img "Vídeo" [ref=e1328]
+                - generic [ref=e1332]:
+                  - generic [ref=e1333]: Fútbol
+                  - link [ref=e1336] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/07/campeon-mundo-espana-desatado-locura-comuna-13-medellin-video.html
+                    - heading "El campeón del mundo con España ha desatado la locura en la Comuna 13 de Medellín" [level=2] [ref=e1337]
+                  - generic [ref=e1338]:
+                    - generic [ref=e1340]:
+                      - generic [ref=e1341]: Contenido actualizado
+                      - text: Hace 2 días
+                    - generic [ref=e1347]:
+                      - generic [ref=e1348]: "Duración del vídeo:"
+                      - text: 1:40 min.
+              - link [ref=e1349] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/07/campeon-mundo-espana-desatado-locura-comuna-13-medellin-video.html
+                - generic [ref=e1350]: El campeón del mundo con España ha desatado la locura en la Comuna 13 de Medellín
+          - group "16 de 17" [ref=e1351]:
+            - article [ref=e1352]:
+              - generic [ref=e1353]:
+                - figure [ref=e1355]:
+                  - img "El Real Madrid ha fichado a Diomande por 125 millones de euros, convirtiéndose así en el fichaje más caro de la historia del club. Tras él aparecen Jude Bellingham, Gareth Bale, Eden Hazard, Cristiano Ronaldo, Aurélien Tchouaméni y la leyenda Zinedine Zidane entre las incorporaciones más costosas del conjunto blanco." [ref=e1357]
+                  - img "Vídeo" [ref=e1359]
+                - generic [ref=e1363]:
+                  - generic [ref=e1364]: Fútbol
+                  - link [ref=e1367] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/07/125-millones-diomande-fichajes-caros-real-madr-video.html
+                    - 'heading "125 millones por Diomande: los fichajes más caros del Real Madrid" [level=2] [ref=e1368]'
+                  - generic [ref=e1369]:
+                    - generic [ref=e1371]:
+                      - generic [ref=e1372]: Contenido actualizado
+                      - text: Hace 2 días
+                    - generic [ref=e1378]:
+                      - generic [ref=e1379]: "Duración del vídeo:"
+                      - text: 2:52 min.
+              - link [ref=e1380] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/07/125-millones-diomande-fichajes-caros-real-madr-video.html
+                - generic [ref=e1381]: "125 millones por Diomande: los fichajes más caros del Real Madrid"
+          - group "17 de 17" [ref=e1382]:
+            - article [ref=e1383]:
+              - generic [ref=e1384]:
+                - figure [ref=e1386]:
+                  - img "El periodista revela lo que el club rojiblanco podría hacer una vez termine el Mundial." [ref=e1388]
+                  - img "Vídeo" [ref=e1390]
+                - generic [ref=e1394]:
+                  - generic [ref=e1395]: MATTEO MORETTO
+                  - link [ref=e1398] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/06/matteo-moretto-fc-barcelona-da-perdido-fichaje-julian-alvarez-video.html
+                    - heading "\"El Barça da por perdido a Julián\"" [level=2] [ref=e1399]
+                  - generic [ref=e1400]:
+                    - generic [ref=e1402]:
+                      - generic [ref=e1403]: Contenido actualizado
+                      - text: Hace 3 días
+                    - generic [ref=e1409]:
+                      - generic [ref=e1410]: "Duración del vídeo:"
+                      - text: 0:44 min.
+              - link [ref=e1411] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/06/matteo-moretto-fc-barcelona-da-perdido-fichaje-julian-alvarez-video.html
+                - generic [ref=e1412]: "\"El Barça da por perdido a Julián\""
+        - button "Diapositiva anterior" [disabled] [ref=e1413] [cursor=pointer]:
+          - img "carousel prev" [ref=e1414]
+        - generic [ref=e1416]:
+          - generic [ref=e1417] [cursor=pointer]
+          - generic [ref=e1418] [cursor=pointer]
+          - generic [ref=e1419] [cursor=pointer]
+          - generic [ref=e1420] [cursor=pointer]
+          - generic [ref=e1421] [cursor=pointer]
+          - generic [ref=e1422] [cursor=pointer]
+        - button "Siguiente diapositiva" [ref=e1423] [cursor=pointer]:
+          - img "carousel next" [ref=e1424]
+    - region [ref=e1433]
+    - generic [ref=e1435]:
+      - heading "DESTACAMOS" [level=2] [ref=e1437]
+      - generic [ref=e1440]:
+        - generic [ref=e1442]:
+          - article [ref=e1444]:
+            - generic [ref=e1445]:
+              - figure [ref=e1447]:
+                - img "James Harden posa antes de la Final de la Copa del Mundo entre España y Argentina." [ref=e1449]
+              - generic [ref=e1450]:
+                - generic [ref=e1451]: NBA
+                - link [ref=e1454] [cursor=pointer]:
+                  - /url: https://www.marca.com/baloncesto/nba/2026/08/09/harden-libra-carcel-detenido-pistola-coche.html
+                  - heading "¡Harden se libra de la cárcel tras ser detenido con una pistola en su coche!" [level=2] [ref=e1455]
+                - generic [ref=e1456]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1457]:
+                        - generic [ref=e1458]: "Redacción:"
+                        - text: JOSÉ LUIS MARTÍNEZ
+                  - link "8 comentarios" [ref=e1459] [cursor=pointer]:
+                    - /url: https://www.marca.com/baloncesto/nba/2026/08/09/harden-libra-carcel-detenido-pistola-coche.html#ancla_comentarios
+                    - generic [ref=e1464]:
+                      - text: "8"
+                      - generic [ref=e1465]: comentarios
+            - link [ref=e1466] [cursor=pointer]:
+              - /url: https://www.marca.com/baloncesto/nba/2026/08/09/harden-libra-carcel-detenido-pistola-coche.html
+              - generic [ref=e1467]: ¡Harden se libra de la cárcel tras ser detenido con una pistola en su coche!
+          - article [ref=e1469]:
+            - generic [ref=e1470]:
+              - figure [ref=e1472]:
+                - 'img "SEOUL, SOUTH KOREA - AUGUST 05: Head coach Enzo Maresca of Manchester City is seen during the preseason friendly match between Manchester City and Team K League at Seoul World Cup Stadium on August 05, 2026 in Seoul, South Korea. (Photo by Chung Sung-Jun/Getty Images)" [ref=e1474]'
+              - generic [ref=e1475]:
+                - generic [ref=e1476]: Premier League
+                - link [ref=e1479] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/premier-league/2026/08/09/maresca-habla-claro-sobre-rodri-viernes-estara-mancester.html
+                  - 'heading "Maresca habla claro sobre Rodri: \"El viernes estará en Mánchester\"" [level=2] [ref=e1480]'
+                - generic [ref=e1481]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1482]:
+                        - generic [ref=e1483]: "Redacción:"
+                        - text: GORKA MARCOS
+                  - link "60 comentarios" [ref=e1484] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/premier-league/2026/08/09/maresca-habla-claro-sobre-rodri-viernes-estara-mancester.html#ancla_comentarios
+                    - generic [ref=e1489]:
+                      - text: "60"
+                      - generic [ref=e1490]: comentarios
+            - link [ref=e1491] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/premier-league/2026/08/09/maresca-habla-claro-sobre-rodri-viernes-estara-mancester.html
+              - generic [ref=e1492]: "Maresca habla claro sobre Rodri: \"El viernes estará en Mánchester\""
+          - article [ref=e1494]:
+            - generic [ref=e1495]:
+              - figure [ref=e1497]:
+                - img "fdgfdgdgfdg" [ref=e1499]
+              - generic [ref=e1500]:
+                - generic [ref=e1501]: Pádel
+                - link [ref=e1504] [cursor=pointer]:
+                  - /url: https://www.marca.com/padel/2026/08/09/martina-calvo-claudia-fernandez-reinan-londres-son-historia-padel.html
+                  - 'heading "Historia del pádel: pulverizan todos los récords de precocidad ganando en Londres" [level=2] [ref=e1505]'
+                - generic [ref=e1506]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1507]:
+                        - generic [ref=e1508]: "Redacción:"
+                        - text: JESÚS MATA
+                  - link "4 comentarios" [ref=e1509] [cursor=pointer]:
+                    - /url: https://www.marca.com/padel/2026/08/09/martina-calvo-claudia-fernandez-reinan-londres-son-historia-padel.html#ancla_comentarios
+                    - generic [ref=e1514]:
+                      - text: "4"
+                      - generic [ref=e1515]: comentarios
+            - link [ref=e1516] [cursor=pointer]:
+              - /url: https://www.marca.com/padel/2026/08/09/martina-calvo-claudia-fernandez-reinan-londres-son-historia-padel.html
+              - generic [ref=e1517]: "Historia del pádel: pulverizan todos los récords de precocidad ganando en Londres"
+          - article [ref=e1519]:
+            - generic [ref=e1520]:
+              - figure [ref=e1522]:
+                - img "Mudryk, de vuelta a los terrenos de juego." [ref=e1524]
+              - generic [ref=e1525]:
+                - generic [ref=e1526]: fútbol
+                - link [ref=e1529] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/premier-league/2026/08/09/mudryk-615-dias-despues-sido-periodo-dificil-mi-carrera.html
+                  - heading "Mudryk, 615 días después" [level=2] [ref=e1530]
+                - generic [ref=e1531]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1532]:
+                        - generic [ref=e1533]: "Redacción:"
+                        - text: GORKA MARCOS
+                  - link "2 comentarios" [ref=e1534] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/premier-league/2026/08/09/mudryk-615-dias-despues-sido-periodo-dificil-mi-carrera.html#ancla_comentarios
+                    - generic [ref=e1539]:
+                      - text: "2"
+                      - generic [ref=e1540]: comentarios
+            - link [ref=e1541] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/premier-league/2026/08/09/mudryk-615-dias-despues-sido-periodo-dificil-mi-carrera.html
+              - generic [ref=e1542]: Mudryk, 615 días después
+            - list "Noticias relacionadas" [ref=e1544]:
+              - listitem [ref=e1545]:
+                - link "El Chelsea no puede con el Johor" [ref=e1546] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/premier-league/2026/08/09/cara-cruz-chelsea-victoria-milan-agonico-empate-johor-espanol.html
+          - article [ref=e1548]:
+            - generic [ref=e1549]:
+              - figure [ref=e1551]:
+                - img "Valencia, en un amistoso." [ref=e1553]
+              - generic [ref=e1554]:
+                - generic [ref=e1555]: Valencia
+                - link [ref=e1558] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/valencia/2026/08/09/valencia-roto-pleno-mes-agosto-bronca-interminable.html
+                  - heading "El Valencia está 'roto' en pleno mes de agosto" [level=2] [ref=e1559]
+                - generic [ref=e1560]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1561]:
+                        - generic [ref=e1562]: "Redacción:"
+                        - text: DIEGO PICÓ
+                  - link "340 comentarios" [ref=e1563] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/valencia/2026/08/09/valencia-roto-pleno-mes-agosto-bronca-interminable.html#ancla_comentarios
+                    - generic [ref=e1568]:
+                      - text: "340"
+                      - generic [ref=e1569]: comentarios
+            - link [ref=e1570] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/valencia/2026/08/09/valencia-roto-pleno-mes-agosto-bronca-interminable.html
+              - generic [ref=e1571]: El Valencia está 'roto' en pleno mes de agosto
+          - article [ref=e1573]:
+            - generic [ref=e1574]:
+              - figure [ref=e1576]:
+                - img "Jugadores del Real Madrid celebrando un tanto ante el Ferencvaros." [ref=e1578]
+              - generic [ref=e1579]:
+                - generic [ref=e1580]: Real Madrid
+                - link [ref=e1583] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/real-madrid/2026/08/09/caben-20-plan-mou.html
+                  - heading "Mou no quiere relleno" [level=2] [ref=e1584]
+                - generic [ref=e1585]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1586]:
+                        - generic [ref=e1587]: "Redacción:"
+                        - text: SERGIO RODRÍGUEZ C.
+                  - link "270 comentarios" [ref=e1588] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/real-madrid/2026/08/09/caben-20-plan-mou.html#ancla_comentarios
+                    - generic [ref=e1593]:
+                      - text: "270"
+                      - generic [ref=e1594]: comentarios
+            - link [ref=e1595] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/real-madrid/2026/08/09/caben-20-plan-mou.html
+              - generic [ref=e1596]: Mou no quiere relleno
+        - region [ref=e1599]
+    - generic [ref=e1601]:
+      - heading "ACTUALIDAD" [level=2] [ref=e1603]
+      - generic [ref=e1606]:
+        - generic [ref=e1607]:
+          - article [ref=e1610]:
+            - generic [ref=e1611]:
+              - figure [ref=e1613]:
+                - img "Las jugadoras españolas celebran su triunfo" [ref=e1615]
+              - generic [ref=e1616]:
+                - generic [ref=e1617]: Balonmano
+                - link [ref=e1620] [cursor=pointer]:
+                  - /url: https://www.marca.com/balonmano/2026/08/09/espana-remonta-gana-mundial-junior-femenino-montenegro.html
+                  - heading "España remonta y gana el Mundial junior femenino a Montenegro" [level=2] [ref=e1621]
+                - generic [ref=e1622]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1623]:
+                        - generic [ref=e1624]: "Redacción:"
+                        - text: F.M.C.
+                  - link "0 comentarios" [ref=e1625] [cursor=pointer]:
+                    - /url: https://www.marca.com/balonmano/2026/08/09/espana-remonta-gana-mundial-junior-femenino-montenegro.html#ancla_comentarios
+                    - generic [ref=e1630]:
+                      - text: "0"
+                      - generic [ref=e1631]: comentarios
+            - link [ref=e1632] [cursor=pointer]:
+              - /url: https://www.marca.com/balonmano/2026/08/09/espana-remonta-gana-mundial-junior-femenino-montenegro.html
+              - generic [ref=e1633]: España remonta y gana el Mundial junior femenino a Montenegro
+          - generic [ref=e1634]:
+            - article [ref=e1637]:
+              - generic [ref=e1638]:
+                - figure [ref=e1640]
+                - generic [ref=e1642]:
+                  - generic [ref=e1643]: Atletismo
+                  - link [ref=e1646] [cursor=pointer]:
+                    - /url: https://www.marca.com/atletismo/2026/08/09/duplantis-werro-otros-nombres-propios-seguir-europeo-birmingham.html
+                    - heading "Duplantis, Werro... y otros nombres propios a seguir en el Europeo de Birmingham" [level=2] [ref=e1647]
+                  - generic [ref=e1648]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e1649]:
+                          - generic [ref=e1650]: "Redacción:"
+                          - text: BEGOÑA FLEITAS
+                    - link "0 comentarios" [ref=e1651] [cursor=pointer]:
+                      - /url: https://www.marca.com/atletismo/2026/08/09/duplantis-werro-otros-nombres-propios-seguir-europeo-birmingham.html#ancla_comentarios
+                      - generic [ref=e1656]:
+                        - text: "0"
+                        - generic [ref=e1657]: comentarios
+              - link [ref=e1658] [cursor=pointer]:
+                - /url: https://www.marca.com/atletismo/2026/08/09/duplantis-werro-otros-nombres-propios-seguir-europeo-birmingham.html
+                - generic [ref=e1659]: Duplantis, Werro... y otros nombres propios a seguir en el Europeo de Birmingham
+            - generic [ref=e1660]:
+              - article [ref=e1662]:
+                - generic [ref=e1663]:
+                  - figure [ref=e1665]:
+                    - img "Kang In Lee, en su debut." [ref=e1667]
+                  - generic [ref=e1668]:
+                    - generic [ref=e1669]: Atlético de Madrid
+                    - link [ref=e1672] [cursor=pointer]:
+                      - /url: https://www.marca.com/futbol/atletico/2026/08/09/kang-in-lee-me-vale-jugar-posicion-dar-120.html
+                      - 'heading "Kang In Lee: “Me vale jugar en cualquier posición, voy a dar el 120%”" [level=2] [ref=e1673]'
+                    - generic [ref=e1674]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e1675]:
+                            - generic [ref=e1676]: "Redacción:"
+                            - text: ISAAC SUÁREZ
+                      - link "18 comentarios" [ref=e1677] [cursor=pointer]:
+                        - /url: https://www.marca.com/futbol/atletico/2026/08/09/kang-in-lee-me-vale-jugar-posicion-dar-120.html#ancla_comentarios
+                        - generic [ref=e1682]:
+                          - text: "18"
+                          - generic [ref=e1683]: comentarios
+                - link [ref=e1684] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/atletico/2026/08/09/kang-in-lee-me-vale-jugar-posicion-dar-120.html
+                  - generic [ref=e1685]: "Kang In Lee: “Me vale jugar en cualquier posición, voy a dar el 120%”"
+              - article [ref=e1687]:
+                - generic [ref=e1688]:
+                  - figure [ref=e1690]:
+                    - img "El Cholo Simeone, durante el partido ante el Manchester City" [ref=e1692]
+                  - generic [ref=e1693]:
+                    - generic [ref=e1694]: Atlético de Madrid
+                    - link [ref=e1697] [cursor=pointer]:
+                      - /url: https://www.marca.com/futbol/atletico/2026/08/09/cholo-simeone-preocupado-todavia-pudimos-entrenar-grupo.html
+                      - 'heading "Simeone: \"Estoy preocupado, todavía no pudimos entrenar en grupo\"" [level=2] [ref=e1698]'
+                    - generic [ref=e1699]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e1700]:
+                            - generic [ref=e1701]: "Redacción:"
+                            - text: ISAAC SUÁREZ
+                      - link "37 comentarios" [ref=e1702] [cursor=pointer]:
+                        - /url: https://www.marca.com/futbol/atletico/2026/08/09/cholo-simeone-preocupado-todavia-pudimos-entrenar-grupo.html#ancla_comentarios
+                        - generic [ref=e1707]:
+                          - text: "37"
+                          - generic [ref=e1708]: comentarios
+                - link [ref=e1709] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/atletico/2026/08/09/cholo-simeone-preocupado-todavia-pudimos-entrenar-grupo.html
+                  - generic [ref=e1710]: "Simeone: \"Estoy preocupado, todavía no pudimos entrenar en grupo\""
+              - article [ref=e1712]:
+                - generic [ref=e1713]:
+                  - figure [ref=e1715]:
+                    - img "Robbie Ure celebra un gol con el Sirius." [ref=e1717]
+                  - generic [ref=e1718]:
+                    - generic [ref=e1719]: Sevilla
+                    - link [ref=e1722] [cursor=pointer]:
+                      - /url: https://www.marca.com/futbol/sevilla/2026/08/09/robbie-ure-sera-9-sevilla.html
+                      - heading "Robbie Ure será el '9' del Sevilla" [level=2] [ref=e1723]
+                    - generic [ref=e1724]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e1725]:
+                            - generic [ref=e1726]: "Redacción:"
+                            - text: ROCÍO GUEVARA
+                      - link "147 comentarios" [ref=e1727] [cursor=pointer]:
+                        - /url: https://www.marca.com/futbol/sevilla/2026/08/09/robbie-ure-sera-9-sevilla.html#ancla_comentarios
+                        - generic [ref=e1732]:
+                          - text: "147"
+                          - generic [ref=e1733]: comentarios
+                - link [ref=e1734] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/sevilla/2026/08/09/robbie-ure-sera-9-sevilla.html
+                  - generic [ref=e1735]: Robbie Ure será el '9' del Sevilla
+        - region [ref=e1738]
+    - region [ref=e1745]
+    - generic [ref=e1750]:
+      - article [ref=e1752]:
+        - generic [ref=e1753]:
+          - figure [ref=e1755]:
+            - img "Ferran Torres y Julián Alvarez" [ref=e1757]
+          - generic [ref=e1758]:
+            - generic [ref=e1759]: Predicciones Apuestas
+            - link [ref=e1762] [cursor=pointer]:
+              - /url: https://www.marca.com/apuestas-deportivas/predicciones/2026/08/05/triangulo-barcelona-atletico-psg-empieza-inclinarse.html
+              - heading "El triángulo entre Barcelona, Atlético y PSG empieza a inclinarse" [level=2] [ref=e1763]
+            - generic [ref=e1764]:
+              - list:
+                - listitem:
+                  - generic [ref=e1765]:
+                    - generic [ref=e1766]: "Redacción:"
+                    - text: R. GONZÁLEZ
+              - link "0 comentarios" [ref=e1767] [cursor=pointer]:
+                - /url: https://www.marca.com/apuestas-deportivas/predicciones/2026/08/05/triangulo-barcelona-atletico-psg-empieza-inclinarse.html#ancla_comentarios
+                - generic [ref=e1772]:
+                  - text: "0"
+                  - generic [ref=e1773]: comentarios
+        - link [ref=e1774] [cursor=pointer]:
+          - /url: https://www.marca.com/apuestas-deportivas/predicciones/2026/08/05/triangulo-barcelona-atletico-psg-empieza-inclinarse.html
+          - generic [ref=e1775]: El triángulo entre Barcelona, Atlético y PSG empieza a inclinarse
+      - article [ref=e1777]:
+        - generic [ref=e1778]:
+          - figure [ref=e1780]:
+            - img "Jannik Sinner, durante el pasado torneo de Wimbledon." [ref=e1782]
+          - generic [ref=e1783]:
+            - generic [ref=e1784]: Masters 1000 Cincinnati
+            - link [ref=e1787] [cursor=pointer]:
+              - /url: https://www.marca.com/tenis/masters-1000-cincinnati/2026/08/09/sinner-une-alcaraz-tampoco-estara-cincinnati.html
+              - heading "Sinner se 'une' a Alcaraz y tampoco estará en Cincinnati" [level=2] [ref=e1788]
+            - generic [ref=e1789]:
+              - list:
+                - listitem:
+                  - generic: "Redacción:"
+              - link "0 comentarios" [ref=e1791] [cursor=pointer]:
+                - /url: https://www.marca.com/tenis/masters-1000-cincinnati/2026/08/09/sinner-une-alcaraz-tampoco-estara-cincinnati.html#ancla_comentarios
+                - generic [ref=e1796]:
+                  - text: "0"
+                  - generic [ref=e1797]: comentarios
+        - link [ref=e1798] [cursor=pointer]:
+          - /url: https://www.marca.com/tenis/masters-1000-cincinnati/2026/08/09/sinner-une-alcaraz-tampoco-estara-cincinnati.html
+          - generic [ref=e1799]: Sinner se 'une' a Alcaraz y tampoco estará en Cincinnati
+      - article [ref=e1801]:
+        - generic [ref=e1802]:
+          - figure [ref=e1804]:
+            - img "IMAGEN REDIRECCIÓN FANTASY" [ref=e1806]
+          - generic [ref=e1807]:
+            - generic [ref=e1808]: Movistar Fantasy MARCA
+            - link [ref=e1811] [cursor=pointer]:
+              - /url: https://www.marca.com/juega-fantasy.html
+              - heading "Juega al Fantasy 26/27 con más de 10.000 euros en premios" [level=2] [ref=e1812]
+            - generic [ref=e1813]:
+              - list:
+                - listitem:
+                  - generic [ref=e1814]:
+                    - generic [ref=e1815]: "Redacción:"
+                    - text: LOLO BELLTALL
+              - link "0 comentarios" [ref=e1816] [cursor=pointer]:
+                - /url: https://www.marca.com/juega-fantasy.html#ancla_comentarios
+                - generic [ref=e1821]:
+                  - text: "0"
+                  - generic [ref=e1822]: comentarios
+        - link [ref=e1823] [cursor=pointer]:
+          - /url: https://www.marca.com/juega-fantasy.html
+          - generic [ref=e1824]: Juega al Fantasy 26/27 con más de 10.000 euros en premios
+        - list "Noticias relacionadas" [ref=e1826]:
+          - listitem [ref=e1827]:
+            - link "Así se juega al Fantasy con más ligas y mejores premios" [ref=e1828] [cursor=pointer]:
+              - /url: https://www.marca.com/fantasy/2026/08/04/temporadon-10-000-euros-premios.html
+    - generic [ref=e1830]:
+      - heading "TIRAMILLAS" [level=2] [ref=e1832]
+      - generic [ref=e1835]:
+        - generic [ref=e1837]:
+          - article [ref=e1839]:
+            - generic [ref=e1840]:
+              - figure [ref=e1842]:
+                - img "Aitana de vacaciones este verano." [ref=e1844]
+              - generic [ref=e1845]:
+                - generic [ref=e1846]: Música
+                - link [ref=e1849] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/musica/2026/08/09/aitana-deja-seguir-300-personas-instagram-miguel-bernardeau-sebastian-yatra-clara-galle.html
+                  - 'heading "Aitana deja de seguir a más de 300 personas en Instagram: Miguel Bernardeau, Sebastián Yatra, Clara Galle..." [level=2] [ref=e1850]'
+                - generic [ref=e1851]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "41 comentarios" [ref=e1853] [cursor=pointer]:
+                    - /url: https://www.marca.com/tiramillas/musica/2026/08/09/aitana-deja-seguir-300-personas-instagram-miguel-bernardeau-sebastian-yatra-clara-galle.html#ancla_comentarios
+                    - generic [ref=e1858]:
+                      - text: "41"
+                      - generic [ref=e1859]: comentarios
+            - link [ref=e1860] [cursor=pointer]:
+              - /url: https://www.marca.com/tiramillas/musica/2026/08/09/aitana-deja-seguir-300-personas-instagram-miguel-bernardeau-sebastian-yatra-clara-galle.html
+              - generic [ref=e1861]: "Aitana deja de seguir a más de 300 personas en Instagram: Miguel Bernardeau, Sebastián Yatra, Clara Galle..."
+            - list "Noticias relacionadas" [ref=e1863]:
+              - listitem [ref=e1864]:
+                - link "Una actriz predice cuándo podrían acabar 'Los Simpson'" [ref=e1865] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/series/2026/08/09/nancy-cartwright-actriz-simpson-revela-podria-acabar-serie-mi-opinion.html
+          - article [ref=e1867]:
+            - generic [ref=e1868]:
+              - figure [ref=e1870]:
+                - img "Japón crea una 'nevera para humanos' para combatir el calor." [ref=e1872]
+              - generic [ref=e1873]:
+                - generic [ref=e1874]: Sociedad
+                - link [ref=e1877] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/japon-crea-nevera-humanos-combatir-calor-alcanzan-15-c-consumen-mitad-aire-acondicionado.html
+                  - heading "Japón fabrica una 'nevera para humanos' para combatir el calor en el puesto de trabajo" [level=2] [ref=e1878]
+                - generic [ref=e1879]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "25 comentarios" [ref=e1881] [cursor=pointer]:
+                    - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/japon-crea-nevera-humanos-combatir-calor-alcanzan-15-c-consumen-mitad-aire-acondicionado.html#ancla_comentarios
+                    - generic [ref=e1886]:
+                      - text: "25"
+                      - generic [ref=e1887]: comentarios
+            - link [ref=e1888] [cursor=pointer]:
+              - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/japon-crea-nevera-humanos-combatir-calor-alcanzan-15-c-consumen-mitad-aire-acondicionado.html
+              - generic [ref=e1889]: Japón fabrica una 'nevera para humanos' para combatir el calor en el puesto de trabajo
+            - list "Noticias relacionadas" [ref=e1891]:
+              - listitem [ref=e1892]:
+                - link "Israel rechaza el plan para Gaza impulsado por Trump" [ref=e1893] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/politica/2026/08/09/israel-rechaza-plan-gaza-impulsado-donald-trump.html
+          - article [ref=e1895]:
+            - generic [ref=e1896]:
+              - figure [ref=e1898]:
+                - img "Joe Jonas." [ref=e1900]
+              - generic [ref=e1901]:
+                - generic [ref=e1902]: Música
+                - link [ref=e1905] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/musica/2026/08/09/joe-jonas-sobre-escasa-acogida-tuvo-primer-disco-solitario-comence-primera-vez-terapia-lograr-exito.html
+                  - 'heading "Joe Jonas desvela el motivo por el que fue al psicólogo: “Comencé a ir al no lograr el éxito”" [level=2] [ref=e1906]'
+                - generic [ref=e1907]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e1909] [cursor=pointer]:
+                    - /url: https://www.marca.com/tiramillas/musica/2026/08/09/joe-jonas-sobre-escasa-acogida-tuvo-primer-disco-solitario-comence-primera-vez-terapia-lograr-exito.html#ancla_comentarios
+                    - generic [ref=e1914]:
+                      - text: "0"
+                      - generic [ref=e1915]: comentarios
+            - link [ref=e1916] [cursor=pointer]:
+              - /url: https://www.marca.com/tiramillas/musica/2026/08/09/joe-jonas-sobre-escasa-acogida-tuvo-primer-disco-solitario-comence-primera-vez-terapia-lograr-exito.html
+              - generic [ref=e1917]: "Joe Jonas desvela el motivo por el que fue al psicólogo: “Comencé a ir al no lograr el éxito”"
+            - list "Noticias relacionadas" [ref=e1919]:
+              - listitem [ref=e1920]:
+                - link "Un reactor nuclear a 1,6 km de profundidad" [ref=e1921] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/ciencia/2026/08/09/reactor-nuclear-1-6-kilometros-profundidad-estados-unidos-aprueba-diseno-seguridad.html
+          - article [ref=e1923]:
+            - generic [ref=e1924]:
+              - figure [ref=e1926]:
+                - img "Imagen de archivo del Castell de l’Olla." [ref=e1928]
+              - generic [ref=e1929]:
+                - generic [ref=e1930]: Sucesos
+                - link [ref=e1933] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/sucesos/2026/08/09/castell-l-olla-altea-deja-27-heridos-11-unidad-quemados-hospital-general-alicante.html
+                  - 'heading "Unos fuegos artificiales en Altea dejan 27 heridos: 11 de ellos han sido hospitalizados" [level=2] [ref=e1934]'
+                - generic [ref=e1935]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "7 comentarios" [ref=e1937] [cursor=pointer]:
+                    - /url: https://www.marca.com/tiramillas/sucesos/2026/08/09/castell-l-olla-altea-deja-27-heridos-11-unidad-quemados-hospital-general-alicante.html#ancla_comentarios
+                    - generic [ref=e1942]:
+                      - text: "7"
+                      - generic [ref=e1943]: comentarios
+            - link [ref=e1944] [cursor=pointer]:
+              - /url: https://www.marca.com/tiramillas/sucesos/2026/08/09/castell-l-olla-altea-deja-27-heridos-11-unidad-quemados-hospital-general-alicante.html
+              - generic [ref=e1945]: "Unos fuegos artificiales en Altea dejan 27 heridos: 11 de ellos han sido hospitalizados"
+            - list "Noticias relacionadas" [ref=e1947]:
+              - listitem [ref=e1948]:
+                - link "Dos niños y un adulto mueren en una piscina tras una venganza familiar en Italia" [ref=e1949] [cursor=pointer]:
+                  - /url: https://www.marca.com/tiramillas/sucesos/2026/08/08/tragedia-pequeno-pueblo-italia-dos-ninos-adulto-mueren-piscina-venganza-familiar.html
+          - article [ref=e1951]:
+            - generic [ref=e1952]:
+              - figure [ref=e1954]:
+                - img "gafa" [ref=e1956]
+              - generic [ref=e1957]:
+                - generic [ref=e1958]: bazar
+                - link [ref=e1961] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/2026/08/09/6a74c2fcca4741f07d8b45ba.html
+                  - 'heading "Los mejores chollos de la semana en Amazon: Adidas, Hawkers y Tommy Hilfiger con hasta un 68% de descuento" [level=2] [ref=e1962]'
+                - generic [ref=e1963]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e1965] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/2026/08/09/6a74c2fcca4741f07d8b45ba.html#ancla_comentarios
+                    - generic [ref=e1970]:
+                      - text: "0"
+                      - generic [ref=e1971]: comentarios
+            - link [ref=e1972] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/2026/08/09/6a74c2fcca4741f07d8b45ba.html
+              - generic [ref=e1973]: "Los mejores chollos de la semana en Amazon: Adidas, Hawkers y Tommy Hilfiger con hasta un 68% de descuento"
+            - list "Noticias relacionadas" [ref=e1975]:
+              - listitem [ref=e1976]:
+                - link "La nueva camiseta de España ya está a la venta" [ref=e1977] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/deporte-salud/2026/08/05/6a72f9ed268e3e264e8b4571.html
+          - article [ref=e1979]:
+            - generic [ref=e1980]:
+              - figure [ref=e1982]
+              - generic [ref=e1984]:
+                - generic [ref=e1985]: CUÍDATEplus
+                - link [ref=e1988] [cursor=pointer]:
+                  - /url: https://cuidateplus.marca.com/bienestar/2026/07/20/carlos-egea-experto-sueno-dormir-6-horas-o-mas-9-consecuencias-salud-aumenta-riesgo-mortalidad-185399.html
+                  - 'heading "Carlos Egea, experto en sueño: \"Si duermes más de esta cantidad de horas aumentas tu mortalidad\"" [level=2] [ref=e1989]'
+                - generic [ref=e1990]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e1991]:
+                        - generic [ref=e1992]: "Redacción:"
+                        - text: JOANNA GUILLÉN
+                  - link "0 comentarios" [ref=e1993] [cursor=pointer]:
+                    - /url: https://cuidateplus.marca.com/bienestar/2026/07/20/carlos-egea-experto-sueno-dormir-6-horas-o-mas-9-consecuencias-salud-aumenta-riesgo-mortalidad-185399.html#ancla_comentarios
+                    - generic [ref=e1998]:
+                      - text: "0"
+                      - generic [ref=e1999]: comentarios
+            - link [ref=e2000] [cursor=pointer]:
+              - /url: https://cuidateplus.marca.com/bienestar/2026/07/20/carlos-egea-experto-sueno-dormir-6-horas-o-mas-9-consecuencias-salud-aumenta-riesgo-mortalidad-185399.html
+              - generic [ref=e2001]: "Carlos Egea, experto en sueño: \"Si duermes más de esta cantidad de horas aumentas tu mortalidad\""
+        - generic [ref=e2004]:
+          - generic [ref=e2005]:
+            - generic [ref=e2006]: Últimas Noticias
+            - link "Ver más" [ref=e2007] [cursor=pointer]:
+              - /url: https://www.marca.com/ultimas-noticias.html
+          - list [ref=e2009]:
+            - listitem [ref=e2010]:
+              - link "19:27 Millonada del Como por Chalobah" [ref=e2011] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/liga-italiana/2026/08/09/millonada-chalobah.html
+                - time [ref=e2012]: 19:27
+                - generic [ref=e2013]: Millonada del Como por Chalobah
+            - listitem [ref=e2014]:
+              - link "19:22 Duplantis, Werro... y otros nombres propios a seguir en el Europeo de Birmingham" [ref=e2015] [cursor=pointer]:
+                - /url: https://www.marca.com/atletismo/2026/08/09/duplantis-werro-otros-nombres-propios-seguir-europeo-birmingham.html
+                - time [ref=e2016]: 19:22
+                - generic [ref=e2017]: Duplantis, Werro... y otros nombres propios a seguir en el Europeo de Birmingham
+            - listitem [ref=e2018]:
+              - 'link "19:17 El hijo de Joe Biden actualiza el estado de salud de su padre en plena lucha contra el cáncer: “No se encuentra bien”" [ref=e2019] [cursor=pointer]':
+                - /url: https://www.marca.com/tiramillas/sociedad/2026/08/09/hijo-joe-biden-actualiza-salud-padre-plena-lucha-cancer-encuentra-bien.html
+                - time [ref=e2020]: 19:17
+                - generic [ref=e2021]: "El hijo de Joe Biden actualiza el estado de salud de su padre en plena lucha contra el cáncer: “No se encuentra bien”"
+            - listitem [ref=e2022]:
+              - link "19:12 España remonta y gana el Mundial junior femenino a Montenegro" [ref=e2023] [cursor=pointer]:
+                - /url: https://www.marca.com/balonmano/2026/08/09/espana-remonta-gana-mundial-junior-femenino-montenegro.html
+                - time [ref=e2024]: 19:12
+                - generic [ref=e2025]: España remonta y gana el Mundial junior femenino a Montenegro
+            - listitem [ref=e2026]:
+              - link "19:09 Vollering gana la última etapa y la general del Tour de Francia" [ref=e2027] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/2026/08/09/vollering-gana-ultima-etapa-general-tour-francia.html
+                - time [ref=e2028]: 19:09
+                - generic [ref=e2029]: Vollering gana la última etapa y la general del Tour de Francia
+            - listitem [ref=e2030]:
+              - link "18:48 Agudín busca minutos lejos del Oviedo" [ref=e2031] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/oviedo/2026/08/09/agudin-busca-minutos-lejos-oviedo.html
+                - time [ref=e2032]: 18:48
+                - generic [ref=e2033]: Agudín busca minutos lejos del Oviedo
+            - listitem [ref=e2034]:
+              - 'link "18:46 Esto es lo que ocurriría si hay nubes el día del eclipse de Sol: puede modificar temporalmente la atmósfera" [ref=e2035] [cursor=pointer]':
+                - /url: https://www.marca.com/tiramillas/tiempo/2026/08/09/esto-ocurriria-hay-nubes-dia-eclipse-sol-modificar-temporalmente-atmosfera.html
+                - time [ref=e2036]: 18:46
+                - generic [ref=e2037]: "Esto es lo que ocurriría si hay nubes el día del eclipse de Sol: puede modificar temporalmente la atmósfera"
+            - listitem [ref=e2038]:
+              - 'link "18:37 Descenso del Sella: la fiesta que no cabe en una frase" [ref=e2039] [cursor=pointer]':
+                - /url: https://www.marca.com/otros-deportes/2026/08/09/descenso-sella-fiesta-frase.html
+                - time [ref=e2040]: 18:37
+                - generic [ref=e2041]: "Descenso del Sella: la fiesta que no cabe en una frase"
+            - listitem [ref=e2042]:
+              - link "18:35 De la Fuente se emociona por el reconocimiento de su pueblo" [ref=e2043] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/fuente-emociona-reconocimiento-pueblo.html
+                - time [ref=e2044]: 18:35
+                - generic [ref=e2045]: De la Fuente se emociona por el reconocimiento de su pueblo
+            - listitem [ref=e2046]:
+              - link "18:26 La WNBA, al borde del incendio por la batalla trans" [ref=e2047] [cursor=pointer]:
+                - /url: https://www.marca.com/baloncesto/2026/08/09/wnba-borde-incendio-batalla-trans.html
+                - time [ref=e2048]: 18:26
+                - generic [ref=e2049]: La WNBA, al borde del incendio por la batalla trans
+    - generic [ref=e2054]:
+      - generic [ref=e2056]:
+        - article "." [ref=e2058]:
+          - generic [ref=e2059]:
+            - figure [ref=e2061]:
+              - 'img "Por qué un eclipse solar al 99% no se parece a uno al 100%: estas son las diferencias" [ref=e2062]'
+            - generic [ref=e2063]:
+              - link [ref=e2065] [cursor=pointer]:
+                - /url: https://www.marca.com/tiramillas/ciencia/2026/08/09/eclipse-solar-99-parece-100-son-diferencias-zona-espana-veas.html?intcmp=SIN12201
+                - 'heading "Por qué un eclipse solar al 99% no se parece a uno al 100%: estas son las diferencias" [level=2] [ref=e2066]'
+              - link [ref=e2068] [cursor=pointer]:
+                - /url: https://www.marca.com/tiramillas.html
+                - img "Tiramillas" [ref=e2069]
+          - link [ref=e2075] [cursor=pointer]:
+            - /url: https://www.marca.com/tiramillas/ciencia/2026/08/09/eclipse-solar-99-parece-100-son-diferencias-zona-espana-veas.html?intcmp=SIN12201
+            - generic [ref=e2076]: "Por qué un eclipse solar al 99% no se parece a uno al 100%: estas son las diferencias"
+        - article "." [ref=e2078]:
+          - generic [ref=e2079]:
+            - figure [ref=e2081]:
+              - img "La joya náutica más lujosas y tecnológicamente avanzadas del planeta, de más de 400 millones, fondea en Ibiza" [ref=e2082]
+            - generic [ref=e2083]:
+              - link [ref=e2085] [cursor=pointer]:
+                - /url: https://www.expansion.com/empresas/motor/2026/08/06/6a745797468aebe0198b458e.html?cid=SIN8901&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN8901
+                - heading "La joya náutica más lujosas y tecnológicamente avanzadas del planeta, de más de 400 millones, fondea en Ibiza" [level=2] [ref=e2086]
+              - link [ref=e2088] [cursor=pointer]:
+                - /url: http://www.expansion.com/?cid=SIN8901&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN8901
+                - img "Expansion.com" [ref=e2089]
+          - link [ref=e2093] [cursor=pointer]:
+            - /url: https://www.expansion.com/empresas/motor/2026/08/06/6a745797468aebe0198b458e.html?cid=SIN8901&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN8901
+            - generic [ref=e2094]: La joya náutica más lujosas y tecnológicamente avanzadas del planeta, de más de 400 millones, fondea en Ibiza
+        - complementary [ref=e2096]:
+          - article "." [ref=e2097]:
+            - generic [ref=e2098]:
+              - figure [ref=e2100]:
+                - img "Albert Pla, cantante y actor. \"Me la suda mucho que España ganase el Mundial, prefería a Argentina, por supuesto\"" [ref=e2101]
+              - generic [ref=e2102]:
+                - link [ref=e2104] [cursor=pointer]:
+                  - /url: https://www.elmundo.es/cultura/musica/2026/08/06/6a60f40b21efa0121b8b457b.html?cid=SIN12201&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN12201
+                  - paragraph [ref=e2105]: "\"Me la suda mucho que España ganase el Mundial, prefería a Argentina, por supuesto\""
+                - link [ref=e2107] [cursor=pointer]:
+                  - /url: https://www.elmundo.es/?cid=SIN12201&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN12201
+                  - img "El Mundo" [ref=e2108]
+            - link [ref=e2112] [cursor=pointer]:
+              - /url: https://www.elmundo.es/cultura/musica/2026/08/06/6a60f40b21efa0121b8b457b.html?cid=SIN12201&utm_source=marca.com&utm_medium=interno_bt&utm_campaign=SIN12201
+              - generic [ref=e2113]: "\"Me la suda mucho que España ganase el Mundial, prefería a Argentina, por supuesto\""
+      - region [ref=e2117]
+    - generic [ref=e2119]:
+      - heading "AL DÍA" [level=2] [ref=e2121]
+      - generic [ref=e2124]:
+        - generic [ref=e2125]:
+          - article [ref=e2128]:
+            - generic [ref=e2129]:
+              - figure [ref=e2131]:
+                - img "De la Fuente." [ref=e2133]
+              - generic [ref=e2134]:
+                - generic [ref=e2135]: Fútbol
+                - link [ref=e2138] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/2026/08/09/fuente-emociona-reconocimiento-pueblo.html
+                  - heading "De la Fuente se emociona por el reconocimiento de su pueblo" [level=2] [ref=e2139]
+                - generic [ref=e2140]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2142] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/09/fuente-emociona-reconocimiento-pueblo.html#ancla_comentarios
+                    - generic [ref=e2147]:
+                      - text: "0"
+                      - generic [ref=e2148]: comentarios
+            - link [ref=e2149] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/2026/08/09/fuente-emociona-reconocimiento-pueblo.html
+              - generic [ref=e2150]: De la Fuente se emociona por el reconocimiento de su pueblo
+          - generic [ref=e2151]:
+            - article [ref=e2154]:
+              - generic [ref=e2155]:
+                - figure [ref=e2157]:
+                  - img "pedri" [ref=e2159]
+                  - img "Galería" [ref=e2161]
+                - generic [ref=e2170]:
+                  - generic [ref=e2171]: VACACIONES
+                  - link [ref=e2174] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/album/2026/05/30/galeria-vacaciones-verano-futbolistas.html
+                    - heading "Pedri cumple su promesa y se transforma" [level=2] [ref=e2175]
+                  - generic [ref=e2176]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e2177]:
+                          - generic [ref=e2178]: "Redacción:"
+                          - text: R. M.
+              - link [ref=e2179] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/album/2026/05/30/galeria-vacaciones-verano-futbolistas.html
+                - generic [ref=e2180]: Pedri cumple su promesa y se transforma
+            - generic [ref=e2181]:
+              - article [ref=e2183]:
+                - generic [ref=e2184]:
+                  - figure [ref=e2186]:
+                    - img "Salida del Descenso del Sella en Arriondas" [ref=e2188]
+                  - generic [ref=e2189]:
+                    - generic [ref=e2190]: Piragüismo
+                    - link [ref=e2193] [cursor=pointer]:
+                      - /url: https://www.marca.com/otros-deportes/2026/08/09/descenso-sella-fiesta-frase.html
+                      - 'heading "Descenso del Sella: la fiesta que no cabe en una frase" [level=2] [ref=e2194]'
+                    - generic [ref=e2195]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e2196]:
+                            - generic [ref=e2197]: "Redacción:"
+                            - text: GERARDO RIQUELME
+                      - link "0 comentarios" [ref=e2198] [cursor=pointer]:
+                        - /url: https://www.marca.com/otros-deportes/2026/08/09/descenso-sella-fiesta-frase.html#ancla_comentarios
+                        - generic [ref=e2203]:
+                          - text: "0"
+                          - generic [ref=e2204]: comentarios
+                - link [ref=e2205] [cursor=pointer]:
+                  - /url: https://www.marca.com/otros-deportes/2026/08/09/descenso-sella-fiesta-frase.html
+                  - generic [ref=e2206]: "Descenso del Sella: la fiesta que no cabe en una frase"
+              - article [ref=e2208]:
+                - generic [ref=e2209]:
+                  - figure [ref=e2211]:
+                    - img "David Almansa, en Silverstone." [ref=e2213]
+                  - generic [ref=e2214]:
+                    - generic [ref=e2215]: GP Gran Bretaña MotoGP
+                    - link [ref=e2218] [cursor=pointer]:
+                      - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/almansa-gana-moto3-lider-quiles-ausente-operado.html
+                      - heading "Almansa gana en Moto3, con el líder Quiles ausente y ya operado" [level=2] [ref=e2219]
+                    - generic [ref=e2220]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e2221]:
+                            - generic [ref=e2222]: "Redacción:"
+                            - text: JAIME MARTÍN
+                      - link "2 comentarios" [ref=e2223] [cursor=pointer]:
+                        - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/almansa-gana-moto3-lider-quiles-ausente-operado.html#ancla_comentarios
+                        - generic [ref=e2228]:
+                          - text: "2"
+                          - generic [ref=e2229]: comentarios
+                - link [ref=e2230] [cursor=pointer]:
+                  - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/almansa-gana-moto3-lider-quiles-ausente-operado.html
+                  - generic [ref=e2231]: Almansa gana en Moto3, con el líder Quiles ausente y ya operado
+              - article [ref=e2233]:
+                - generic [ref=e2234]:
+                  - figure [ref=e2236]:
+                    - img "Filip Salac." [ref=e2238]
+                  - generic [ref=e2239]:
+                    - generic [ref=e2240]: GP Gran Bretaña Moto2
+                    - link [ref=e2243] [cursor=pointer]:
+                      - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/salac-estrena-moto2-manu-gonzalez-pasa-primero-14.html
+                      - heading "Salac se estrena en Moto2 y Manu González pasa de primero a 14º" [level=2] [ref=e2244]
+                    - generic [ref=e2245]:
+                      - list:
+                        - listitem:
+                          - generic [ref=e2246]:
+                            - generic [ref=e2247]: "Redacción:"
+                            - text: JAIME MARTÍN
+                      - link "5 comentarios" [ref=e2248] [cursor=pointer]:
+                        - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/salac-estrena-moto2-manu-gonzalez-pasa-primero-14.html#ancla_comentarios
+                        - generic [ref=e2253]:
+                          - text: "5"
+                          - generic [ref=e2254]: comentarios
+                - link [ref=e2255] [cursor=pointer]:
+                  - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/salac-estrena-moto2-manu-gonzalez-pasa-primero-14.html
+                  - generic [ref=e2256]: Salac se estrena en Moto2 y Manu González pasa de primero a 14º
+        - region [ref=e2259]
+    - region [ref=e2266]
+    - generic [ref=e2271]:
+      - article [ref=e2273]:
+        - generic [ref=e2274]:
+          - figure [ref=e2276]:
+            - img "Jorge Martín, en el podio." [ref=e2278]
+          - generic [ref=e2279]:
+            - generic [ref=e2280]: GP Gran Bretaña MotoGP
+            - link [ref=e2283] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/jorge-martin-valor-lider.html
+              - 'heading "Jorge Martín: \"Ahora no tiene valor estar líder o no\"" [level=2] [ref=e2284]'
+            - generic [ref=e2285]:
+              - list:
+                - listitem:
+                  - generic [ref=e2286]:
+                    - generic [ref=e2287]: "Redacción:"
+                    - text: JAIME MARTÍN
+              - link "2 comentarios" [ref=e2288] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/jorge-martin-valor-lider.html#ancla_comentarios
+                - generic [ref=e2293]:
+                  - text: "2"
+                  - generic [ref=e2294]: comentarios
+        - link [ref=e2295] [cursor=pointer]:
+          - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/jorge-martin-valor-lider.html
+          - generic [ref=e2296]: "Jorge Martín: \"Ahora no tiene valor estar líder o no\""
+      - article [ref=e2298]:
+        - generic [ref=e2299]:
+          - figure [ref=e2301]:
+            - img "Raúl Fernández, en el podio." [ref=e2303]
+          - generic [ref=e2304]:
+            - generic [ref=e2305]: GP Gran Bretaña MotoGP
+            - link [ref=e2308] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-contemplamos-llegar-vivo-ultimas-carreras.html
+              - 'heading "Raúl Fernández: \"No contemplamos llegar vivo a las últimas carreras\"" [level=2] [ref=e2309]'
+            - generic [ref=e2310]:
+              - list:
+                - listitem:
+                  - generic [ref=e2311]:
+                    - generic [ref=e2312]: "Redacción:"
+                    - text: JAIME MARTÍN
+              - link "0 comentarios" [ref=e2313] [cursor=pointer]:
+                - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-contemplamos-llegar-vivo-ultimas-carreras.html#ancla_comentarios
+                - generic [ref=e2318]:
+                  - text: "0"
+                  - generic [ref=e2319]: comentarios
+        - link [ref=e2320] [cursor=pointer]:
+          - /url: https://www.marca.com/motor/motogp/gp-gran-bretana/2026/08/09/raul-fernandez-contemplamos-llegar-vivo-ultimas-carreras.html
+          - generic [ref=e2321]: "Raúl Fernández: \"No contemplamos llegar vivo a las últimas carreras\""
+      - article [ref=e2323]:
+        - generic [ref=e2324]:
+          - figure [ref=e2326]:
+            - img "Se van a jugar tres jornadas en dos semanas." [ref=e2328]
+          - generic [ref=e2329]:
+            - generic [ref=e2330]: Movistar Fantasy MARCA
+            - link [ref=e2333] [cursor=pointer]:
+              - /url: https://www.marca.com/fantasy/2026/08/03/alineaciones-jornada-1-laliga-ea-sports.html
+              - heading "Alineaciones para la jornada 1 de LaLiga EA Sports" [level=2] [ref=e2334]
+            - generic [ref=e2335]:
+              - list:
+                - listitem:
+                  - generic [ref=e2336]:
+                    - generic [ref=e2337]: "Redacción:"
+                    - text: LOLO BELLTALL/PABLO BROTONS
+              - link "3 comentarios" [ref=e2338] [cursor=pointer]:
+                - /url: https://www.marca.com/fantasy/2026/08/03/alineaciones-jornada-1-laliga-ea-sports.html#ancla_comentarios
+                - generic [ref=e2343]:
+                  - text: "3"
+                  - generic [ref=e2344]: comentarios
+        - link [ref=e2345] [cursor=pointer]:
+          - /url: https://www.marca.com/fantasy/2026/08/03/alineaciones-jornada-1-laliga-ea-sports.html
+          - generic [ref=e2346]: Alineaciones para la jornada 1 de LaLiga EA Sports
+    - region [ref=e2353]
+    - generic [ref=e2358]:
+      - generic [ref=e2360]:
+        - article [ref=e2362]:
+          - generic [ref=e2363]:
+            - figure [ref=e2365]:
+              - img "ffdfffsdfs" [ref=e2367]
+            - generic [ref=e2368]:
+              - generic [ref=e2369]: liverpool 2-3 monaco
+              - link [ref=e2372] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/premier-league/2026/08/09/liverpool-iraola-le-escapa-prueba.html
+                - heading "Al Liverpool de Iraola se le escapa otra prueba en el debut de Víctor Muñoz" [level=2] [ref=e2373]
+              - generic [ref=e2374]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2375]:
+                      - generic [ref=e2376]: "Redacción:"
+                      - text: RUBÉN MOYA
+                - link "0 comentarios" [ref=e2377] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/premier-league/2026/08/09/liverpool-iraola-le-escapa-prueba.html#ancla_comentarios
+                  - generic [ref=e2382]:
+                    - text: "0"
+                    - generic [ref=e2383]: comentarios
+          - link [ref=e2384] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol/premier-league/2026/08/09/liverpool-iraola-le-escapa-prueba.html
+            - generic [ref=e2385]: Al Liverpool de Iraola se le escapa otra prueba en el debut de Víctor Muñoz
+        - article [ref=e2387]:
+          - generic [ref=e2388]:
+            - figure [ref=e2390]:
+              - img "Demi Vollering entra en meta como ganadora de la última etapa del Tour." [ref=e2392]
+            - generic [ref=e2393]:
+              - generic [ref=e2394]: Ciclismo
+              - link [ref=e2397] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/2026/08/09/vollering-gana-ultima-etapa-general-tour-francia.html
+                - heading "Vollering gana la última etapa y la general del Tour de Francia" [level=2] [ref=e2398]
+              - generic [ref=e2399]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2400]:
+                      - generic [ref=e2401]: "Redacción:"
+                      - text: EFE
+                - link "7 comentarios" [ref=e2402] [cursor=pointer]:
+                  - /url: https://www.marca.com/ciclismo/2026/08/09/vollering-gana-ultima-etapa-general-tour-francia.html#ancla_comentarios
+                  - generic [ref=e2407]:
+                    - text: "7"
+                    - generic [ref=e2408]: comentarios
+          - link [ref=e2409] [cursor=pointer]:
+            - /url: https://www.marca.com/ciclismo/2026/08/09/vollering-gana-ultima-etapa-general-tour-francia.html
+            - generic [ref=e2410]: Vollering gana la última etapa y la general del Tour de Francia
+        - article [ref=e2412]:
+          - generic [ref=e2413]:
+            - figure [ref=e2415]:
+              - img "Marcus Rashford, con el Manchester United." [ref=e2417]
+            - generic [ref=e2418]:
+              - generic [ref=e2419]: Premier League
+              - link [ref=e2422] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/premier-league/2026/08/09/carrick-rescata-rashford.html
+                - heading "Carrick 'rescata' a Rashford" [level=2] [ref=e2423]
+              - generic [ref=e2424]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2425]:
+                      - generic [ref=e2426]: "Redacción:"
+                      - text: GORKA MARCOS
+                - link "0 comentarios" [ref=e2427] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/premier-league/2026/08/09/carrick-rescata-rashford.html#ancla_comentarios
+                  - generic [ref=e2432]:
+                    - text: "0"
+                    - generic [ref=e2433]: comentarios
+          - link [ref=e2434] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol/premier-league/2026/08/09/carrick-rescata-rashford.html
+            - generic [ref=e2435]: Carrick 'rescata' a Rashford
+        - article [ref=e2437]:
+          - generic [ref=e2438]:
+            - figure [ref=e2440]:
+              - img "Jódar celebra un punto." [ref=e2442]
+            - generic [ref=e2443]:
+              - generic [ref=e2444]: Copa Davis
+              - link [ref=e2447] [cursor=pointer]:
+                - /url: https://www.marca.com/tenis/copa-davis/2026/08/09/rafa-jodar-liderara-equipo-copa-davis-alcaraz-davidovich.html
+                - heading "España se pone en manos de Rafa Jódar" [level=2] [ref=e2448]
+              - generic [ref=e2449]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2450]:
+                      - generic [ref=e2451]: "Redacción:"
+                      - text: JOAN SOLSONA
+                - link "20 comentarios" [ref=e2452] [cursor=pointer]:
+                  - /url: https://www.marca.com/tenis/copa-davis/2026/08/09/rafa-jodar-liderara-equipo-copa-davis-alcaraz-davidovich.html#ancla_comentarios
+                  - generic [ref=e2457]:
+                    - text: "20"
+                    - generic [ref=e2458]: comentarios
+          - link [ref=e2459] [cursor=pointer]:
+            - /url: https://www.marca.com/tenis/copa-davis/2026/08/09/rafa-jodar-liderara-equipo-copa-davis-alcaraz-davidovich.html
+            - generic [ref=e2460]: España se pone en manos de Rafa Jódar
+        - article [ref=e2462]:
+          - generic [ref=e2463]:
+            - figure [ref=e2465]:
+              - img "Clarke, viendo un partido de los Grizzlies desde el banquillo de la pasada campaña" [ref=e2467]
+            - generic [ref=e2468]:
+              - generic [ref=e2469]: NBA
+              - link [ref=e2472] [cursor=pointer]:
+                - /url: https://www.marca.com/baloncesto/nba/2026/08/09/verdad-sobre-muerte-accidental-brandon-clarke-heroina-cocaina.html
+                - 'heading "La verdad sobre la muerte \"accidental\" de Brandon Clarke: heroína y cocaína" [level=2] [ref=e2473]'
+              - generic [ref=e2474]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2475]:
+                      - generic [ref=e2476]: "Redacción:"
+                      - text: JOSÉ LUIS MARTÍNEZ
+                - link "0 comentarios" [ref=e2477] [cursor=pointer]:
+                  - /url: https://www.marca.com/baloncesto/nba/2026/08/09/verdad-sobre-muerte-accidental-brandon-clarke-heroina-cocaina.html#ancla_comentarios
+                  - generic [ref=e2482]:
+                    - text: "0"
+                    - generic [ref=e2483]: comentarios
+          - link [ref=e2484] [cursor=pointer]:
+            - /url: https://www.marca.com/baloncesto/nba/2026/08/09/verdad-sobre-muerte-accidental-brandon-clarke-heroina-cocaina.html
+            - generic [ref=e2485]: "La verdad sobre la muerte \"accidental\" de Brandon Clarke: heroína y cocaína"
+        - article [ref=e2487]:
+          - generic [ref=e2488]:
+            - generic:
+              - figure:
+                - link "Una imagen del momento clave. Vídeo":
+                  - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/polemica-sacude-tour-gran-batalla-final-has-hecho.html
+                  - generic:
+                    - img "Una imagen del momento clave."
+                  - img "Vídeo" [ref=e2490] [cursor=pointer]
+            - generic [ref=e2494]:
+              - generic [ref=e2495]: Tour de Francia
+              - link [ref=e2498] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/polemica-sacude-tour-gran-batalla-final-has-hecho.html
+                - 'heading "La polémica que sacude el Tour: \"¿Por qué has hecho eso?\"" [level=2] [ref=e2499]'
+              - generic [ref=e2500]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2501]:
+                      - generic [ref=e2502]: "Redacción:"
+                      - text: NACHO LABARGA
+                - link "75 comentarios" [ref=e2503] [cursor=pointer]:
+                  - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/polemica-sacude-tour-gran-batalla-final-has-hecho.html#ancla_comentarios
+                  - generic [ref=e2508]:
+                    - text: "75"
+                    - generic [ref=e2509]: comentarios
+          - link [ref=e2510] [cursor=pointer]:
+            - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/polemica-sacude-tour-gran-batalla-final-has-hecho.html
+            - generic [ref=e2511]: "La polémica que sacude el Tour: \"¿Por qué has hecho eso?\""
+      - region [ref=e2514]
+    - generic [ref=e2519]:
+      - generic [ref=e2520]:
+        - article [ref=e2523]:
+          - generic [ref=e2524]:
+            - generic [ref=e2525]:
+              - figure:
+                - link "Rafa Jódar celebra su victoria sobre Jiri Lehecka Vídeo":
+                  - /url: https://www.marca.com/tenis/masters-1000-canada/2026/08/09/rafa-jodar-gasolina-rato-arrolla-lehecka-canada.html
+                  - generic:
+                    - img "Rafa Jódar celebra su victoria sobre Jiri Lehecka"
+                  - img "Vídeo" [ref=e2527] [cursor=pointer]
+            - generic [ref=e2531]:
+              - generic [ref=e2532]: tenis
+              - link [ref=e2535] [cursor=pointer]:
+                - /url: https://www.marca.com/tenis/masters-1000-canada/2026/08/09/rafa-jodar-gasolina-rato-arrolla-lehecka-canada.html
+                - heading "Arrollador Jódar" [level=2] [ref=e2536]
+              - generic [ref=e2537]:
+                - list:
+                  - listitem:
+                    - generic: "Redacción:"
+                - link "84 comentarios" [ref=e2539] [cursor=pointer]:
+                  - /url: https://www.marca.com/tenis/masters-1000-canada/2026/08/09/rafa-jodar-gasolina-rato-arrolla-lehecka-canada.html#ancla_comentarios
+                  - generic [ref=e2544]:
+                    - text: "84"
+                    - generic [ref=e2545]: comentarios
+          - link [ref=e2546] [cursor=pointer]:
+            - /url: https://www.marca.com/tenis/masters-1000-canada/2026/08/09/rafa-jodar-gasolina-rato-arrolla-lehecka-canada.html
+            - generic [ref=e2547]: Arrollador Jódar
+        - generic [ref=e2548]:
+          - article [ref=e2551]:
+            - generic [ref=e2552]:
+              - figure [ref=e2554]:
+                - img "Rodrigo De Paul homenajeando a Messi." [ref=e2556]
+              - generic [ref=e2557]:
+                - generic [ref=e2558]: LEAGUES CUP
+                - link [ref=e2561] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/2026/08/09/inter-miami-cae-noche-marcada-homenaje-messi-fallecimiento-padre.html
+                  - heading "\"Lloramos contigo... Messi, nunca caminarás solo\"" [level=2] [ref=e2562]
+                - generic [ref=e2563]:
+                  - list:
+                    - listitem:
+                      - generic [ref=e2564]:
+                        - generic [ref=e2565]: "Redacción:"
+                        - text: CÉSAR DÍAZ
+                  - link "28 comentarios" [ref=e2566] [cursor=pointer]:
+                    - /url: https://www.marca.com/futbol/2026/08/09/inter-miami-cae-noche-marcada-homenaje-messi-fallecimiento-padre.html#ancla_comentarios
+                    - generic [ref=e2571]:
+                      - text: "28"
+                      - generic [ref=e2572]: comentarios
+            - link [ref=e2573] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/2026/08/09/inter-miami-cae-noche-marcada-homenaje-messi-fallecimiento-padre.html
+              - generic [ref=e2574]: "\"Lloramos contigo... Messi, nunca caminarás solo\""
+          - generic [ref=e2575]:
+            - article [ref=e2577]:
+              - generic [ref=e2578]:
+                - figure [ref=e2580]:
+                  - img "Vollering, de amarillo en una imagen de archivo." [ref=e2582]
+                - generic [ref=e2583]:
+                  - generic [ref=e2584]: Tour de Francia
+                  - link [ref=e2587] [cursor=pointer]:
+                    - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/ocho-segundos-decidir-tour-final-sonado-vollering-muerde-movistar-suena-blasi-aprieta.html
+                    - 'heading "Ocho segundos para decidir el Tour en un final soñado: Vollering muerde, Movistar sueña y Blasi aprieta" [level=2] [ref=e2588]'
+                  - generic [ref=e2589]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e2590]:
+                          - generic [ref=e2591]: "Redacción:"
+                          - text: NACHO LABARGA
+                    - link "1 comentarios" [ref=e2592] [cursor=pointer]:
+                      - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/ocho-segundos-decidir-tour-final-sonado-vollering-muerde-movistar-suena-blasi-aprieta.html#ancla_comentarios
+                      - generic [ref=e2597]:
+                        - text: "1"
+                        - generic [ref=e2598]: comentarios
+              - link [ref=e2599] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/tour-francia/2026/08/09/ocho-segundos-decidir-tour-final-sonado-vollering-muerde-movistar-suena-blasi-aprieta.html
+                - generic [ref=e2600]: "Ocho segundos para decidir el Tour en un final soñado: Vollering muerde, Movistar sueña y Blasi aprieta"
+            - article [ref=e2602]:
+              - generic [ref=e2603]:
+                - figure [ref=e2605]:
+                  - img "Quillan Saliklld tras noquear a Beneil Dariush." [ref=e2607]
+                - generic [ref=e2608]:
+                  - generic [ref=e2609]: UFC
+                  - link [ref=e2612] [cursor=pointer]:
+                    - /url: https://www.marca.com/combates-ufc/2026/08/09/salkilld-arrasa-gamrot-postula-futuro-contendiente-titulo-ufc.html
+                    - heading "Salkilld arrasa a Gamrot y se postula como futuro contendiente al título de la UFC" [level=2] [ref=e2613]
+                  - generic [ref=e2614]:
+                    - list:
+                      - listitem:
+                        - generic [ref=e2615]:
+                          - generic [ref=e2616]: "Redacción:"
+                          - text: PEDRO DE PABLOS
+                    - link "4 comentarios" [ref=e2617] [cursor=pointer]:
+                      - /url: https://www.marca.com/combates-ufc/2026/08/09/salkilld-arrasa-gamrot-postula-futuro-contendiente-titulo-ufc.html#ancla_comentarios
+                      - generic [ref=e2622]:
+                        - text: "4"
+                        - generic [ref=e2623]: comentarios
+              - link [ref=e2624] [cursor=pointer]:
+                - /url: https://www.marca.com/combates-ufc/2026/08/09/salkilld-arrasa-gamrot-postula-futuro-contendiente-titulo-ufc.html
+                - generic [ref=e2625]: Salkilld arrasa a Gamrot y se postula como futuro contendiente al título de la UFC
+            - article [ref=e2627]:
+              - generic [ref=e2628]:
+                - figure [ref=e2630]:
+                  - img "Alejandro Ríos posa con la bandera española tras su bronce en el Mundial sub'20." [ref=e2632]
+                - generic [ref=e2633]:
+                  - generic [ref=e2634]: Atletismo
+                  - link [ref=e2637] [cursor=pointer]:
+                    - /url: https://www.marca.com/atletismo/2026/08/09/alejandro-rios-logra-historico-bronce-mundial-sub-20-800-metros.html
+                    - heading "Alejandro Ríos logra un histórico bronce mundial sub'20 en 800 metros" [level=2] [ref=e2638]
+                  - generic [ref=e2639]:
+                    - list:
+                      - listitem:
+                        - generic: "Redacción:"
+                    - link "8 comentarios" [ref=e2641] [cursor=pointer]:
+                      - /url: https://www.marca.com/atletismo/2026/08/09/alejandro-rios-logra-historico-bronce-mundial-sub-20-800-metros.html#ancla_comentarios
+                      - generic [ref=e2646]:
+                        - text: "8"
+                        - generic [ref=e2647]: comentarios
+              - link [ref=e2648] [cursor=pointer]:
+                - /url: https://www.marca.com/atletismo/2026/08/09/alejandro-rios-logra-historico-bronce-mundial-sub-20-800-metros.html
+                - generic [ref=e2649]: Alejandro Ríos logra un histórico bronce mundial sub'20 en 800 metros
+      - region [ref=e2652]
+    - generic [ref=e2657]:
+      - generic [ref=e2659]:
+        - article [ref=e2661]:
+          - generic [ref=e2662]:
+            - figure [ref=e2664]:
+              - img "Ter Stegen, con el Ajax" [ref=e2666]
+            - generic [ref=e2667]:
+              - generic [ref=e2668]: PEC Zwolle 0-2 Ajax
+              - link [ref=e2671] [cursor=pointer]:
+                - /url: https://www.marca.com/futbol/2026/08/09/ter-stegen-luce-michel-estrena-victoria-eredivisie.html
+                - heading "Ter Stegen se luce y Míchel se estrena con victoria en la Eredivisie" [level=2] [ref=e2672]
+              - generic [ref=e2673]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2674]:
+                      - generic [ref=e2675]: "Redacción:"
+                      - text: RODRIGO G. PASCUAL
+                - link "0 comentarios" [ref=e2676] [cursor=pointer]:
+                  - /url: https://www.marca.com/futbol/2026/08/09/ter-stegen-luce-michel-estrena-victoria-eredivisie.html#ancla_comentarios
+                  - generic [ref=e2681]:
+                    - text: "0"
+                    - generic [ref=e2682]: comentarios
+          - link [ref=e2683] [cursor=pointer]:
+            - /url: https://www.marca.com/futbol/2026/08/09/ter-stegen-luce-michel-estrena-victoria-eredivisie.html
+            - generic [ref=e2684]: Ter Stegen se luce y Míchel se estrena con victoria en la Eredivisie
+        - article [ref=e2686]:
+          - generic [ref=e2687]:
+            - figure [ref=e2689]:
+              - img "El 'Hispania', con el Rey Felipe VI al timón, en la tercera jornada de competición." [ref=e2691]
+            - generic [ref=e2692]:
+              - generic [ref=e2693]: Copa del Rey Mapfre
+              - link [ref=e2696] [cursor=pointer]:
+                - /url: https://www.marca.com/vela/copa-del-rey/2026/08/08/felipe-vi-subcampeon-copa-rey-mapfre-hispania.html
+                - heading "Felipe VI, subcampeón de la Copa del Rey Mapfre con el 'Hispania'" [level=2] [ref=e2697]
+              - generic [ref=e2698]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2699]:
+                      - generic [ref=e2700]: "Redacción:"
+                      - text: ALMUDENA RIVERA
+                - link "42 comentarios" [ref=e2701] [cursor=pointer]:
+                  - /url: https://www.marca.com/vela/copa-del-rey/2026/08/08/felipe-vi-subcampeon-copa-rey-mapfre-hispania.html#ancla_comentarios
+                  - generic [ref=e2706]:
+                    - text: "42"
+                    - generic [ref=e2707]: comentarios
+          - link [ref=e2708] [cursor=pointer]:
+            - /url: https://www.marca.com/vela/copa-del-rey/2026/08/08/felipe-vi-subcampeon-copa-rey-mapfre-hispania.html
+            - generic [ref=e2709]: Felipe VI, subcampeón de la Copa del Rey Mapfre con el 'Hispania'
+        - article [ref=e2711]:
+          - generic [ref=e2712]:
+            - figure [ref=e2714]:
+              - img "Anna Huang en el PIF London Championship" [ref=e2716]
+            - generic [ref=e2717]:
+              - generic [ref=e2718]: Golf
+              - link [ref=e2721] [cursor=pointer]:
+                - /url: https://www.marca.com/golf/2026/08/09/anna-huang-ganadora-pif-london.html
+                - heading "Anna Huang, ganadora del PIF London" [level=2] [ref=e2722]
+              - generic [ref=e2723]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2724]:
+                      - generic [ref=e2725]: "Redacción:"
+                      - text: ELENA MELICH
+                - link "0 comentarios" [ref=e2726] [cursor=pointer]:
+                  - /url: https://www.marca.com/golf/2026/08/09/anna-huang-ganadora-pif-london.html#ancla_comentarios
+                  - generic [ref=e2731]:
+                    - text: "0"
+                    - generic [ref=e2732]: comentarios
+          - link [ref=e2733] [cursor=pointer]:
+            - /url: https://www.marca.com/golf/2026/08/09/anna-huang-ganadora-pif-london.html
+            - generic [ref=e2734]: Anna Huang, ganadora del PIF London
+        - article [ref=e2736]:
+          - generic [ref=e2737]:
+            - figure [ref=e2739]:
+              - img "Marta Llompart conduce el balón" [ref=e2741]
+            - generic [ref=e2742]:
+              - generic [ref=e2743]: Baloncesto
+              - link [ref=e2746] [cursor=pointer]:
+                - /url: https://www.marca.com/baloncesto/2026/08/08/espana-remonta-arrolla-serbia-jugara-francia-final-europeo-femenino-sub-18.html
+                - heading "España remonta y arrolla a Serbia y jugará ante Francia la final del Europeo femenino sub-18" [level=2] [ref=e2747]
+              - generic [ref=e2748]:
+                - list:
+                  - listitem:
+                    - generic: "Redacción:"
+                - link "1 comentarios" [ref=e2750] [cursor=pointer]:
+                  - /url: https://www.marca.com/baloncesto/2026/08/08/espana-remonta-arrolla-serbia-jugara-francia-final-europeo-femenino-sub-18.html#ancla_comentarios
+                  - generic [ref=e2755]:
+                    - text: "1"
+                    - generic [ref=e2756]: comentarios
+          - link [ref=e2757] [cursor=pointer]:
+            - /url: https://www.marca.com/baloncesto/2026/08/08/espana-remonta-arrolla-serbia-jugara-francia-final-europeo-femenino-sub-18.html
+            - generic [ref=e2758]: España remonta y arrolla a Serbia y jugará ante Francia la final del Europeo femenino sub-18
+        - article [ref=e2760]:
+          - generic [ref=e2761]:
+            - figure [ref=e2763]:
+              - img "Vingegaard y Pogacar, antes de la salida de la etapa." [ref=e2765]
+            - generic [ref=e2766]:
+              - generic [ref=e2767]: Ciclismo
+              - link [ref=e2770] [cursor=pointer]:
+                - /url: https://www.marca.com/ciclismo/2026/08/09/desvelan-frustracion-vingegaard-pogacar-simplemente.html
+                - 'heading "Desvelan la frustración de Vingegaard ante Pogacar: “Simplemente, no puedo hacer más”" [level=2] [ref=e2771]'
+              - generic [ref=e2772]:
+                - list:
+                  - listitem:
+                    - generic [ref=e2773]:
+                      - generic [ref=e2774]: "Redacción:"
+                      - text: NACHO LABARGA
+                - link "14 comentarios" [ref=e2775] [cursor=pointer]:
+                  - /url: https://www.marca.com/ciclismo/2026/08/09/desvelan-frustracion-vingegaard-pogacar-simplemente.html#ancla_comentarios
+                  - generic [ref=e2780]:
+                    - text: "14"
+                    - generic [ref=e2781]: comentarios
+          - link [ref=e2782] [cursor=pointer]:
+            - /url: https://www.marca.com/ciclismo/2026/08/09/desvelan-frustracion-vingegaard-pogacar-simplemente.html
+            - generic [ref=e2783]: "Desvelan la frustración de Vingegaard ante Pogacar: “Simplemente, no puedo hacer más”"
+        - article [ref=e2785]:
+          - generic [ref=e2786]:
+            - figure [ref=e2788]:
+              - img "Territorio Apuestas" [ref=e2790]
+            - generic [ref=e2791]:
+              - generic [ref=e2792]: PREDICCIONES
+              - link [ref=e2795] [cursor=pointer]:
+                - /url: "https://www.marca.com/apuestas-deportivas/casas-apuestas.html "
+                - heading "Las mejores casas de apuestas online de España" [level=2] [ref=e2796]
+              - generic [ref=e2797]:
+                - list:
+                  - listitem:
+                    - generic: "Redacción:"
+                - link "0 comentarios" [ref=e2799] [cursor=pointer]:
+                  - /url: "https://www.marca.com/apuestas-deportivas/casas-apuestas.html #ancla_comentarios"
+                  - generic [ref=e2804]:
+                    - text: "0"
+                    - generic [ref=e2805]: comentarios
+          - link [ref=e2806] [cursor=pointer]:
+            - /url: https://www.marca.com/apuestas-deportivas/casas-apuestas.html
+            - generic [ref=e2807]: Las mejores casas de apuestas online de España
+      - region [ref=e2810]
+    - generic [ref=e2812]:
+      - heading "BAZAR Ofertas y regalos" [level=2] [ref=e2814]
+      - generic [ref=e2817]:
+        - generic [ref=e2819]:
+          - article [ref=e2821]:
+            - generic [ref=e2822]:
+              - figure [ref=e2824]:
+                - img "ed34" [ref=e2826]
+              - generic [ref=e2827]:
+                - generic [ref=e2828]: tecnología
+                - link [ref=e2831] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a730736268e3eac3c8b4570.html
+                  - 'heading "Los mejores portátiles reacondicionados están en Back Market: hasta 860 euros de descuento" [level=2] [ref=e2832]'
+                - generic [ref=e2833]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2835] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a730736268e3eac3c8b4570.html#ancla_comentarios
+                    - generic [ref=e2840]:
+                      - text: "0"
+                      - generic [ref=e2841]: comentarios
+            - link [ref=e2842] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a730736268e3eac3c8b4570.html
+              - generic [ref=e2843]: "Los mejores portátiles reacondicionados están en Back Market: hasta 860 euros de descuento"
+          - article [ref=e2845]:
+            - generic [ref=e2846]:
+              - figure [ref=e2848]:
+                - img "xxxxxx" [ref=e2850]
+              - generic [ref=e2851]:
+                - generic [ref=e2852]: tecnología
+                - link [ref=e2855] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/06/6a74ab40ca4741546d8b459e.html
+                  - 'heading "La tele Xiaomi de 65\" que siempre arrasa en ventas vuelve a caer de precio: ahora por solo 350 euros" [level=2] [ref=e2856]'
+                - generic [ref=e2857]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2859] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/06/6a74ab40ca4741546d8b459e.html#ancla_comentarios
+                    - generic [ref=e2864]:
+                      - text: "0"
+                      - generic [ref=e2865]: comentarios
+            - link [ref=e2866] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/06/6a74ab40ca4741546d8b459e.html
+              - generic [ref=e2867]: "La tele Xiaomi de 65\" que siempre arrasa en ventas vuelve a caer de precio: ahora por solo 350 euros"
+          - article [ref=e2869]:
+            - generic [ref=e2870]:
+              - figure [ref=e2872]:
+                - img "gh65" [ref=e2874]
+              - generic [ref=e2875]:
+                - generic [ref=e2876]: tecnología
+                - link [ref=e2879] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a759b2346163fdb668b45aa.html
+                  - 'heading "AliExpress arrasa con tres chollazos tecnológicos: Nintendo Switch 2, una tablet HONOR por menos de 80 euros y Huawei desde 35 euros" [level=2] [ref=e2880]'
+                - generic [ref=e2881]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2883] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a759b2346163fdb668b45aa.html#ancla_comentarios
+                    - generic [ref=e2888]:
+                      - text: "0"
+                      - generic [ref=e2889]: comentarios
+            - link [ref=e2890] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/tecnologia-electronica/2026/08/07/6a759b2346163fdb668b45aa.html
+              - generic [ref=e2891]: "AliExpress arrasa con tres chollazos tecnológicos: Nintendo Switch 2, una tablet HONOR por menos de 80 euros y Huawei desde 35 euros"
+          - article [ref=e2893]:
+            - generic [ref=e2894]:
+              - figure [ref=e2896]:
+                - img "x43" [ref=e2898]
+              - generic [ref=e2899]:
+                - generic [ref=e2900]: hogar
+                - link [ref=e2903] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/2026/08/07/6a75d4df46163f084e8b45c2.html
+                  - 'heading "Amazon rebaja 60 euros una aspiradora Rowenta que parece de gama alta: sin cables y por menos de 170 euros" [level=2] [ref=e2904]'
+                - generic [ref=e2905]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2907] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/2026/08/07/6a75d4df46163f084e8b45c2.html#ancla_comentarios
+                    - generic [ref=e2912]:
+                      - text: "0"
+                      - generic [ref=e2913]: comentarios
+            - link [ref=e2914] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/2026/08/07/6a75d4df46163f084e8b45c2.html
+              - generic [ref=e2915]: "Amazon rebaja 60 euros una aspiradora Rowenta que parece de gama alta: sin cables y por menos de 170 euros"
+          - article [ref=e2917]:
+            - generic [ref=e2918]:
+              - figure [ref=e2920]:
+                - img "moulinex" [ref=e2922]
+              - generic [ref=e2923]:
+                - generic [ref=e2924]: cocina
+                - link [ref=e2927] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a71bd73e2704e642a8b45a4.html
+                  - heading "El tostador de Moulinex que soluciona el gran problema de los modelos tradicionales por solo 20 euros" [level=2] [ref=e2928]
+                - generic [ref=e2929]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2931] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a71bd73e2704e642a8b45a4.html#ancla_comentarios
+                    - generic [ref=e2936]:
+                      - text: "0"
+                      - generic [ref=e2937]: comentarios
+            - link [ref=e2938] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a71bd73e2704e642a8b45a4.html
+              - generic [ref=e2939]: El tostador de Moulinex que soluciona el gran problema de los modelos tradicionales por solo 20 euros
+          - article [ref=e2941]:
+            - generic [ref=e2942]:
+              - figure [ref=e2944]:
+                - img "RELOJ" [ref=e2946]
+              - generic [ref=e2947]:
+                - generic [ref=e2948]: TECNOLOGÍA
+                - link [ref=e2951] [cursor=pointer]:
+                  - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a70a0fb268e3e580e8b4580.html
+                  - heading "El auge de los 'wearables' invisibles o por qué nos hemos cansado tanto de las pantallas" [level=2] [ref=e2952]
+                - generic [ref=e2953]:
+                  - list:
+                    - listitem:
+                      - generic: "Redacción:"
+                  - link "0 comentarios" [ref=e2955] [cursor=pointer]:
+                    - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a70a0fb268e3e580e8b4580.html#ancla_comentarios
+                    - generic [ref=e2960]:
+                      - text: "0"
+                      - generic [ref=e2961]: comentarios
+            - link [ref=e2962] [cursor=pointer]:
+              - /url: https://www.marca.com/regalos-promociones/2026/08/04/6a70a0fb268e3e580e8b4580.html
+              - generic [ref=e2963]: El auge de los 'wearables' invisibles o por qué nos hemos cansado tanto de las pantallas
+        - region [ref=e2967]
+  - complementary [ref=e2968]:
+    - generic [ref=e2969]:
+      - link "Suscríbete a MARCA en Orbyt con un 70% dto. Lo quiero" [ref=e2970] [cursor=pointer]:
+        - /url: https://www.marca.com/deporte/suscripciones/ofertas/?intcmp=portada_ma_orbyt
+      - generic "Cerrar" [ref=e2971]
+  - complementary [ref=e2973]:
+    - img "Cargando..."
+    - generic [ref=e2974]: Cargando siguiente contenido
+  - contentinfo [ref=e2975]:
+    - generic [ref=e2976]:
+      - generic [ref=e2977] [cursor=pointer]: Otras webs de Unidad Editorial
+      - generic [ref=e2981]:
+        - list [ref=e2983]:
+          - listitem [ref=e2984]: Resultados deportivos
+          - listitem [ref=e2985]:
+            - link "Calendario Mundial" [ref=e2986] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/mundial/calendario.html
+          - listitem [ref=e2987]:
+            - link "Palmarés Mundial" [ref=e2988] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/mundial/palmares.html
+          - listitem [ref=e2989]:
+            - link "Selección Española" [ref=e2990] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/seleccion.html
+          - listitem [ref=e2991]:
+            - link "Resultados Mundial" [ref=e2992] [cursor=pointer]:
+              - /url: https://www.marca.com/resultados/futbol.html
+          - listitem [ref=e2993]:
+            - link "Calendario F1" [ref=e2994] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/formula1/calendario.html
+          - listitem [ref=e2995]:
+            - link "Calendario MotoGP" [ref=e2996] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/motogp/calendario.html
+          - listitem [ref=e2997]:
+            - link "Clasificación Pilotos F1" [ref=e2998] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/formula1/clasificacion.html
+        - list [ref=e2999]:
+          - listitem [ref=e3000]: Información deportiva
+          - listitem [ref=e3001]:
+            - link "LaLiga EA SPORTS" [ref=e3002] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/primera-division.html
+          - listitem [ref=e3003]:
+            - link "LaLiga Hypermotion" [ref=e3004] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/segunda-division.html
+          - listitem [ref=e3005]:
+            - link "Mundial 2026" [ref=e3006] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/mundial.html
+          - listitem [ref=e3007]:
+            - link "Power Ranking Mundial" [ref=e3008] [cursor=pointer]:
+              - /url: https://www.marca.com/futbol/mundial/power-ranking.shtml
+          - listitem [ref=e3009]:
+            - link "Fórmula 1" [ref=e3010] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/formula1.html
+          - listitem [ref=e3011]:
+            - link "MotoGP" [ref=e3012] [cursor=pointer]:
+              - /url: https://www.marca.com/motor/motogp.html
+          - listitem [ref=e3013]:
+            - link "UFC" [ref=e3014] [cursor=pointer]:
+              - /url: https://www.marca.com/combates-ufc.html
+        - list [ref=e3015]:
+          - listitem [ref=e3016]: Ocio y entretenimiento
+          - listitem [ref=e3017]:
+            - link "Tiramillas" [ref=e3018] [cursor=pointer]:
+              - /url: https://www.marca.com/tiramillas.html
+          - listitem [ref=e3019]:
+            - link "Coches" [ref=e3020] [cursor=pointer]:
+              - /url: https://www.marca.com/coches-y-motos.html
+          - listitem [ref=e3021]:
+            - link "Loterías" [ref=e3022] [cursor=pointer]:
+              - /url: https://www.marca.com/loteria.html
+          - listitem [ref=e3023]:
+            - link "CuídatePlus" [ref=e3024] [cursor=pointer]:
+              - /url: https://cuidateplus.marca.com/
+          - listitem [ref=e3025]:
+            - link "MARCA Entradas" [ref=e3026] [cursor=pointer]:
+              - /url: https://entradas.marca.com/es
+          - listitem [ref=e3027]:
+            - link "Conversor de moneda" [ref=e3028] [cursor=pointer]:
+              - /url: https://www.expansion.com/ahorro/conversor-divisas/index.html
+          - listitem [ref=e3029]:
+            - link "Traductor El Mundo" [ref=e3030] [cursor=pointer]:
+              - /url: https://www.elmundo.es/traductor/
+        - list [ref=e3031]:
+          - listitem [ref=e3032]: Unidad Editorial
+          - listitem [ref=e3033]:
+            - link "Unidad Editorial" [ref=e3034] [cursor=pointer]:
+              - /url: https://www.unidadeditorial.es/
+          - listitem [ref=e3035]:
+            - link "Expansión" [ref=e3036] [cursor=pointer]:
+              - /url: https://www.expansion.com
+          - listitem [ref=e3037]:
+            - link "El Mundo" [ref=e3038] [cursor=pointer]:
+              - /url: https://www.elmundo.es
+          - listitem [ref=e3039]:
+            - link "Telva" [ref=e3040] [cursor=pointer]:
+              - /url: https://www.telva.com
+          - listitem [ref=e3041]:
+            - link "Diario Médico" [ref=e3042] [cursor=pointer]:
+              - /url: https://www.diariomedico.com
+          - listitem [ref=e3043]:
+            - link "MARCA USA" [ref=e3044] [cursor=pointer]:
+              - /url: https://www.marca.com/en/
+          - listitem [ref=e3045]:
+            - link "Máster Periodismo Deportivo MARCA" [ref=e3046] [cursor=pointer]:
+              - /url: https://www.escuelaunidadeditorial.es/masteres/periodismo-deportivo
+    - generic [ref=e3047]:
+      - list [ref=e3048]:
+        - listitem [ref=e3049]:
+          - paragraph [ref=e3050]: © Unidad Editorial Información Deportiva, S.L.U. Todos los derechos reservados.
+        - listitem [ref=e3051]:
+          - link "Política de cookies" [ref=e3052] [cursor=pointer]:
+            - /url: https://www.marca.com/cookies.html
+        - listitem [ref=e3053]:
+          - link "Política de privacidad" [ref=e3054] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/politica-privacidad.html
+        - listitem [ref=e3055]:
+          - link "Términos y condiciones de uso" [ref=e3056] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/terminos-condiciones-uso.html
+        - listitem [ref=e3057]:
+          - link "Política de minería de datos" [ref=e3058] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/politica-mineria-datos.html
+        - listitem [ref=e3059]:
+          - link "Sección transparencia" [ref=e3060] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/transparencia.html
+        - listitem [ref=e3061]:
+          - link "Certificado OJD" [ref=e3062] [cursor=pointer]:
+            - /url: https://www.ojd.es/
+        - listitem [ref=e3063]:
+          - link "Contacto" [ref=e3064] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/contacto.html
+        - listitem [ref=e3065]:
+          - link "Publicidad" [ref=e3066] [cursor=pointer]:
+            - /url: https://www.unidadeditorial.es/publicidad/
+        - listitem [ref=e3067]:
+          - link "Ayuda" [ref=e3068] [cursor=pointer]:
+            - /url: https://www.marca.com/corporativo/contacto.html
+        - listitem [ref=e3069]:
+          - link "Nuestro equipo" [ref=e3070] [cursor=pointer]:
+            - /url: https://www.marca.com/equipo-marca.html
+        - listitem [ref=e3071]:
+          - link "Venta de contenidos" [ref=e3072] [cursor=pointer]:
+            - /url: https://www.uesyndication.com/
+        - listitem [ref=e3073]:
+          - link "Código ético" [ref=e3074] [cursor=pointer]:
+            - /url: https://www.marca.com/codigo-etico.html
+      - complementary [ref=e3075]:
+        - paragraph [ref=e3076]: Síguenos en
+        - list [ref=e3077]:
+          - listitem "Facebook" [ref=e3078]:
+            - link "Facebook" [ref=e3079] [cursor=pointer]:
+              - /url: https://www.facebook.com/MARCA
+          - listitem "Twitter" [ref=e3084]:
+            - link "Twitter" [ref=e3085] [cursor=pointer]:
+              - /url: https://twitter.com/marca
+          - listitem "Instagram" [ref=e3090]:
+            - link "Instagram" [ref=e3091] [cursor=pointer]:
+              - /url: https://www.instagram.com/marca/
+          - listitem "TikTok" [ref=e3098]:
+            - link "TikTok" [ref=e3099] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@marca.com
+          - listitem "Youtube" [ref=e3106]:
+            - link "Youtube" [ref=e3107] [cursor=pointer]:
+              - /url: https://www.youtube.com/@marca
+          - listitem "RSS" [ref=e3113]:
+            - link "RSS" [ref=e3114] [cursor=pointer]:
+              - /url: https://www.marca.com/rss.html
+  - dialog "Gestión de cookies" [active] [ref=e3119]:
+    - generic [ref=e3121]:
+      - generic [ref=e3122]:
+        - generic [ref=e3123]:
+          - generic [ref=e3125]:
+            - paragraph [ref=e3126]: Pulsando "Acepto y continúo gratis" accedes de forma gratuita y consientes la instalación de cookies propias y de nuestros socios que permiten el seguimiento y análisis de tu comportamiento en el sitio web, así como desarrollar un perfil específico para mostrarte publicidad y contenido personalizado en función del mismo, permitiéndonos financiar nuestra actividad.
+            - paragraph [ref=e3127]:
+              - text: Puedes consultar nuestros socios pulsando
+              - button "aquí" [ref=e3128] [cursor=pointer]
+              - text: . Puedes consultar más información en nuestra
+              - link "Política de Cookies" [ref=e3129] [cursor=pointer]:
+                - /url: javascript:void(0);
+              - text: y retirar en cualquier momento el consentimiento pulsando el botón
+              - button "Configuración de Cookies" [ref=e3130] [cursor=pointer]
+              - text: que aparece disponible en el pie de nuestro sitio web.
+          - button "Acepto y continúo gratis" [ref=e3131] [cursor=pointer]
+        - generic [ref=e3132]:
+          - generic [ref=e3134]:
+            - paragraph [ref=e3135]:
+              - text: Pulsando
+              - generic [ref=e3136]: "\"Rechazo y me suscribo\" no autorizas la instalación de cookies y decides acceder mediante la suscripción cookieless."
+              - text: En este caso, solo se instalarán cookies que sean necesarias para garantizar la navegación.
+            - paragraph [ref=e3137]: Si accedes mediante esta opción, no se utilizarán cookies para analizar el comportamiento ni para mostrar publicidad o contenido personalizado, aunque sí podrás visualizar publicidad general no personalizada.
+            - paragraph [ref=e3138]: Puedes rechazar la instalación de cookies y acceder a nuestro sitio web a través de esta suscripción cookieless pulsando el botón "Rechazo y me suscribo".
+          - button "Rechazo y me suscribo" [ref=e3139] [cursor=pointer]
+      - link "Política de Cookies" [ref=e3140] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - button "Configuración de Cookies" [ref=e3141] [cursor=pointer]
+      - button "Nuestros Socios" [ref=e3142] [cursor=pointer]
+      - generic [ref=e3143]:
+        - text: ¿Eres suscriptor?
+        - link "Inicia sesión" [ref=e3144] [cursor=pointer]:
+          - /url: javascript:void(0);

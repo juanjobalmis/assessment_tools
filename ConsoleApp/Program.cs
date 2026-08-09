@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using AssessmentTools.Commands;
 
 namespace AssessmentTools
@@ -20,6 +20,9 @@ namespace AssessmentTools
                         break;
                     case QuizGeneratorOptions qgo:
                         QuizGenerator.Generate(qgo);
+                        break;
+                    case TestProcessorOptions tpo:
+                        TestProcessor.Generate(tpo);
                         break;
                     default:
                         break;

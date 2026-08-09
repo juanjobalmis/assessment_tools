@@ -1,4 +1,4 @@
-﻿using OfficeOpenXml;
+using OfficeOpenXml;
 using System;
 using System.IO;
 
@@ -19,7 +19,43 @@ namespace SheetWrapper
 
         public Book(string path, bool mustExist)
         {
-            ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+            try
+            {
+                #pragma warning disable CS0618
+                ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+                #pragma warning restore CS0618
+            }
+            catch
+            {
+            }
+
+            try
+            {
+                var licenseProp = typeof(ExcelPackage).GetProperty("License");
+                if (licenseProp != null)
+                {
+                    var licenseObj = licenseProp.GetValue(null);
+                    if (licenseObj != null)
+                    {
+                        var setNonCommPersonal = licenseObj.GetType().GetMethod("SetNonCommercialPersonal", new[] { typeof(string) });
+                        if (setNonCommPersonal != null)
+                        {
+                            setNonCommPersonal.Invoke(licenseObj, new object[] { "NonCommercial" });
+                        }
+                        else
+                        {
+                            var setNonCommOrg = licenseObj.GetType().GetMethod("SetNonCommercialOrganization", new[] { typeof(string) });
+                            if (setNonCommOrg != null)
+                            {
+                                setNonCommOrg.Invoke(licenseObj, new object[] { "NonCommercial" });
+                            }
+                        }
+                    }
+                }
+            }
+            catch
+            {
+            }
             FileInfo fi = new FileInfo(path);
             if (!mustExist && fi.Exists)
                 fi.Delete();
@@ -43,6 +79,11 @@ namespace SheetWrapper
         public CellStyle AddStyle(string name)
         {
             return new CellStyle(book.Workbook.Styles.CreateNamedStyle(name).Style);
+        }
+
+        public void Calculate()
+        {
+            book.Workbook.Calculate();
         }
 
         public void Save()

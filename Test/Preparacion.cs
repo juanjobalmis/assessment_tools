@@ -115,6 +115,15 @@ public static class Preparacion
         string directorioBaseTest = "ag";
         SituateEnDirectorioBase(directorioBaseTest);
         CreateStudentsCSV();
+
+        string template = Path.Combine("..", "tp", "_rubric.xlsx");
+        if (File.Exists(template))
+        {
+            foreach (var student in studentData)
+            {
+                File.Copy(template, $"{student.NameCSV}.xlsx", true);
+            }
+        }
     }
 
     public static void PreparaTestQuiz()
@@ -125,5 +134,24 @@ public static class Preparacion
         if (Directory.Exists("testsAules"))
             Directory.Delete("testsAules", true);
 
+    }
+
+    private static void BorraResultadosTestDeTP()
+    {
+        foreach (string entrada in Directory.GetFiles(Directory.GetCurrentDirectory()))
+        {
+            bool esResultado = !entrada.EndsWith("_rubric.xlsx") && !entrada.EndsWith("alumnos.csv");
+            if (esResultado && (entrada.EndsWith(".xlsx") || entrada.EndsWith(".csv") || entrada.EndsWith(".xml")))
+            {
+                File.Delete(entrada);
+            }
+        }
+    }
+
+    public static void PreparaTestTP()
+    {
+        BorraResultadosTestDeTP();
+        string directorioBaseTest = "tp";
+        SituateEnDirectorioBase(directorioBaseTest);
     }
 }

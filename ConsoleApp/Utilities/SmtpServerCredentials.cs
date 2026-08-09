@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Security.Cryptography;
 using System.Text;
@@ -42,22 +42,20 @@ namespace AssessmentTools.Utilities
         {
             byte[] plaintextBytes = Encoding.UTF8.GetBytes(plaintext);
             byte[] saltBytes = GenerateRandomSalt();
-            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000, HashAlgorithmName.SHA256)) // Usamos SHA256 como algoritmo de hash
+            byte[] derivedBytes = Rfc2898DeriveBytes.Pbkdf2(KEY, saltBytes, 10000, HashAlgorithmName.SHA256, 48);
+            using (Aes encryptor = Aes.Create())
             {
-                using (Aes encryptor = Aes.Create())
+                encryptor.Key = derivedBytes[..32];
+                encryptor.IV = derivedBytes[32..48];
+                using (MemoryStream ms = new())
                 {
-                    encryptor.Key = passwordBytes.GetBytes(32);
-                    encryptor.IV = passwordBytes.GetBytes(16);
-                    using (MemoryStream ms = new())
+                    ms.Write(saltBytes, 0, saltBytes.Length); // Almacenamos la sal al principio del stream
+                    using (CryptoStream cs = new(ms, encryptor.CreateEncryptor(), CryptoStreamMode.Write))
                     {
-                        ms.Write(saltBytes, 0, saltBytes.Length); // Almacenamos la sal al principio del stream
-                        using (CryptoStream cs = new(ms, encryptor.CreateEncryptor(), CryptoStreamMode.Write))
-                        {
-                            cs.Write(plaintextBytes, 0, plaintextBytes.Length);
-                            cs.FlushFinalBlock(); // Aseguramos que todos los datos se escriban
-                        }
-                        return Convert.ToBase64String(ms.ToArray());
+                        cs.Write(plaintextBytes, 0, plaintextBytes.Length);
+                        cs.FlushFinalBlock(); // Aseguramos que todos los datos se escriban
                     }
+                    return Convert.ToBase64String(ms.ToArray());
                 }
             }
         }
@@ -68,21 +66,19 @@ namespace AssessmentTools.Utilities
             byte[] saltBytes = new byte[16];
             Array.Copy(encryptedBytes, 0, saltBytes, 0, saltBytes.Length); // Extraemos la sal
 
-            using (Rfc2898DeriveBytes passwordBytes = new(KEY, saltBytes, 10000, HashAlgorithmName.SHA256)) // Usamos SHA256 como algoritmo de hash
+            byte[] derivedBytes = Rfc2898DeriveBytes.Pbkdf2(KEY, saltBytes, 10000, HashAlgorithmName.SHA256, 48);
+            using (Aes decryptor = Aes.Create())
             {
-                using (Aes decryptor = Aes.Create())
+                decryptor.Key = derivedBytes[..32];
+                decryptor.IV = derivedBytes[32..48];
+                using (MemoryStream ms = new())
                 {
-                    decryptor.Key = passwordBytes.GetBytes(32);
-                    decryptor.IV = passwordBytes.GetBytes(16);
-                    using (MemoryStream ms = new())
+                    using (CryptoStream cs = new(ms, decryptor.CreateDecryptor(), CryptoStreamMode.Write))
                     {
-                        using (CryptoStream cs = new(ms, decryptor.CreateDecryptor(), CryptoStreamMode.Write))
-                        {
-                            cs.Write(encryptedBytes, saltBytes.Length, encryptedBytes.Length - saltBytes.Length);
-                            cs.FlushFinalBlock(); // Aseguramos que todos los datos se escriban
-                        }
-                        return Encoding.UTF8.GetString(ms.ToArray());
+                        cs.Write(encryptedBytes, saltBytes.Length, encryptedBytes.Length - saltBytes.Length);
+                        cs.FlushFinalBlock(); // Aseguramos que todos los datos se escriban
                     }
+                    return Encoding.UTF8.GetString(ms.ToArray());
                 }
             }
         }
